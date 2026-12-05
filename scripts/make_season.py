@@ -27,38 +27,55 @@ for r in rows:
     for t, f, g in ((h, hg, ag), (a, ag, hg)):
         x = table.setdefault(t, dict(teamID=t, played=0, won=0, drawn=0, lost=0, goalsFor=0, goalsAgainst=0)); x["played"] += 1; x["goalsFor"] += f; x["goalsAgainst"] += g
         x["won" if f > g else "drawn" if f == g else "lost"] += 1
-week = max(p["fixture"]["round"] for p in played)
+# A postponed match leaves teams on different game counts. The table's week is the last round
+# every team has completed (the app uses the same rule), and the remaining games are packed into
+# 34 - week matchweeks: in each one a team whose remaining games equal the weeks left must play,
+# the others play when a partner is free (a team with a game in hand gets byes otherwise).
+# Until 2026-12 every week had to be a perfect matching, which a single postponed match makes
+# impossible ("could not pack fixtures", weekly update failed 2026-11-23 and 11-30).
+week = min(count[t] for t in table)
 teams = [i for i in dict.fromkeys(ID.values()) if i in table]  # catalog order
 if len(teams) != 18: raise SystemExit(f"expected 18 Süper Lig teams in the results, found {len(teams)}")
 table = {i: table[i] for i in teams}
 left = [(h, a) for h in teams for a in teams if h != a and (h, a) not in done]
-# Pack the remaining games into exactly 34 - week matchweeks: each week is a perfect matching
-# of the remaining-games graph, found by randomized backtracking, restarting on dead ends.
 rng = random.Random(2026)
 need = 34 - week
 
-def perfect_matching(pool):
-    """pool: list of (home, away). Returns 9 games covering all 18 teams once, or None."""
+def week_matching(pool, weeks_left):
+    """Games for one week: every team with remaining == weeks_left plays, each team at most once,
+    and as many of the others as the backtracking finds. None if the must-play teams cannot all play."""
+    rem = defaultdict(int)
+    for h, a in pool: rem[h] += 1; rem[a] += 1
+    must = {t for t in teams if rem[t] == weeks_left}
+    if any(rem[t] > weeks_left for t in teams): return None
     by_team = defaultdict(list)
     for m in pool: by_team[m[0]].append(m); by_team[m[1]].append(m)
     chosen, used = [], set()
     def go():
-        free = [t for t in teams if t not in used]
+        free = [t for t in must if t not in used]
         if not free: return True
         t = min(free, key=lambda x: sum(1 for m in by_team[x] if m[0] not in used and m[1] not in used))
         opts = [m for m in by_team[t] if m[0] not in used and m[1] not in used]
         rng.shuffle(opts)
+        opts.sort(key=lambda m: -((m[0] in must) + (m[1] in must)))
         for m in opts:
             chosen.append(m); used.update(m)
             if go(): return True
             chosen.pop(); used.difference_update(m)
         return False
-    return chosen[:] if go() else None
+    if not go(): return None
+    # fill the week with optional teams that still have a free opponent
+    rest = [m for m in pool if m[0] not in used and m[1] not in used]
+    rng.shuffle(rest)
+    for m in rest:
+        if m[0] not in used and m[1] not in used:
+            chosen.append(m); used.update(m)
+    return chosen
 
 for attempt in range(500):
     pool = left[:]; weeks = []
     while len(weeks) < need:
-        wk = perfect_matching(pool)
+        wk = week_matching(pool, need - len(weeks))
         if wk is None: break
         for m in wk: pool.remove(m)
         weeks.append(wk)
