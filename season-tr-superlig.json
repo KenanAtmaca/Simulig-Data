@@ -1,173 +1,173 @@
 {
  "isSample": false,
  "season": "2026-27",
- "officialWeek": 11,
- "updatedAt": "2026-11-16T14:10:23Z",
+ "officialWeek": 13,
+ "updatedAt": "2026-12-05T06:45:39Z",
  "state": {
   "competitionID": "tr-superlig",
-  "week": 11,
+  "week": 13,
   "table": [
    {
     "teamID": "tr-gs",
-    "played": 11,
-    "won": 9,
-    "drawn": 1,
-    "lost": 1,
-    "goalsFor": 27,
-    "goalsAgainst": 15
-   },
-   {
-    "teamID": "tr-fb",
-    "played": 11,
-    "won": 6,
-    "drawn": 1,
-    "lost": 4,
-    "goalsFor": 29,
-    "goalsAgainst": 10
-   },
-   {
-    "teamID": "tr-bjk",
-    "played": 11,
-    "won": 7,
-    "drawn": 1,
-    "lost": 3,
-    "goalsFor": 23,
-    "goalsAgainst": 12
-   },
-   {
-    "teamID": "tr-ts",
-    "played": 11,
-    "won": 8,
-    "drawn": 1,
-    "lost": 2,
-    "goalsFor": 26,
-    "goalsAgainst": 8
-   },
-   {
-    "teamID": "tr-ibfk",
-    "played": 11,
-    "won": 5,
+    "played": 13,
+    "won": 10,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 19,
+    "lost": 1,
+    "goalsFor": 30,
     "goalsAgainst": 17
    },
    {
-    "teamID": "tr-sam",
-    "played": 11,
-    "won": 2,
-    "drawn": 1,
-    "lost": 8,
-    "goalsFor": 11,
-    "goalsAgainst": 26
-   },
-   {
-    "teamID": "tr-goz",
-    "played": 11,
-    "won": 4,
-    "drawn": 3,
-    "lost": 4,
-    "goalsFor": 22,
-    "goalsAgainst": 19
-   },
-   {
-    "teamID": "tr-aln",
-    "played": 11,
-    "won": 3,
-    "drawn": 3,
-    "lost": 5,
-    "goalsFor": 9,
-    "goalsAgainst": 18
-   },
-   {
-    "teamID": "tr-kon",
-    "played": 11,
-    "won": 2,
-    "drawn": 2,
-    "lost": 7,
-    "goalsFor": 6,
-    "goalsAgainst": 14
-   },
-   {
-    "teamID": "tr-kas",
-    "played": 11,
-    "won": 5,
-    "drawn": 5,
-    "lost": 1,
-    "goalsFor": 17,
-    "goalsAgainst": 11
-   },
-   {
-    "teamID": "tr-gfk",
-    "played": 11,
-    "won": 2,
-    "drawn": 2,
-    "lost": 7,
-    "goalsFor": 9,
-    "goalsAgainst": 19
-   },
-   {
-    "teamID": "tr-riz",
-    "played": 11,
-    "won": 4,
-    "drawn": 2,
-    "lost": 5,
-    "goalsFor": 13,
-    "goalsAgainst": 16
-   },
-   {
-    "teamID": "tr-eyp",
-    "played": 11,
-    "won": 1,
-    "drawn": 0,
-    "lost": 10,
-    "goalsFor": 3,
-    "goalsAgainst": 30
-   },
-   {
-    "teamID": "tr-koc",
-    "played": 11,
-    "won": 6,
-    "drawn": 1,
-    "lost": 4,
-    "goalsFor": 13,
-    "goalsAgainst": 9
-   },
-   {
-    "teamID": "tr-gb",
-    "played": 11,
-    "won": 3,
-    "drawn": 2,
-    "lost": 6,
-    "goalsFor": 12,
-    "goalsAgainst": 21
-   },
-   {
-    "teamID": "tr-amd",
-    "played": 11,
+    "teamID": "tr-fb",
+    "played": 13,
     "won": 7,
     "drawn": 2,
-    "lost": 2,
+    "lost": 4,
+    "goalsFor": 34,
+    "goalsAgainst": 12
+   },
+   {
+    "teamID": "tr-bjk",
+    "played": 13,
+    "won": 8,
+    "drawn": 2,
+    "lost": 3,
     "goalsFor": 28,
     "goalsAgainst": 15
    },
    {
+    "teamID": "tr-ts",
+    "played": 13,
+    "won": 10,
+    "drawn": 1,
+    "lost": 2,
+    "goalsFor": 28,
+    "goalsAgainst": 8
+   },
+   {
+    "teamID": "tr-ibfk",
+    "played": 13,
+    "won": 7,
+    "drawn": 2,
+    "lost": 4,
+    "goalsFor": 28,
+    "goalsAgainst": 20
+   },
+   {
+    "teamID": "tr-sam",
+    "played": 13,
+    "won": 3,
+    "drawn": 1,
+    "lost": 9,
+    "goalsFor": 15,
+    "goalsAgainst": 29
+   },
+   {
+    "teamID": "tr-goz",
+    "played": 13,
+    "won": 5,
+    "drawn": 3,
+    "lost": 5,
+    "goalsFor": 23,
+    "goalsAgainst": 20
+   },
+   {
+    "teamID": "tr-aln",
+    "played": 13,
+    "won": 3,
+    "drawn": 3,
+    "lost": 7,
+    "goalsFor": 11,
+    "goalsAgainst": 22
+   },
+   {
+    "teamID": "tr-kon",
+    "played": 13,
+    "won": 3,
+    "drawn": 2,
+    "lost": 8,
+    "goalsFor": 10,
+    "goalsAgainst": 19
+   },
+   {
+    "teamID": "tr-kas",
+    "played": 13,
+    "won": 6,
+    "drawn": 5,
+    "lost": 2,
+    "goalsFor": 21,
+    "goalsAgainst": 15
+   },
+   {
+    "teamID": "tr-gfk",
+    "played": 13,
+    "won": 2,
+    "drawn": 2,
+    "lost": 9,
+    "goalsFor": 10,
+    "goalsAgainst": 22
+   },
+   {
+    "teamID": "tr-riz",
+    "played": 13,
+    "won": 6,
+    "drawn": 2,
+    "lost": 5,
+    "goalsFor": 18,
+    "goalsAgainst": 18
+   },
+   {
+    "teamID": "tr-eyp",
+    "played": 13,
+    "won": 1,
+    "drawn": 0,
+    "lost": 12,
+    "goalsFor": 4,
+    "goalsAgainst": 36
+   },
+   {
+    "teamID": "tr-koc",
+    "played": 13,
+    "won": 7,
+    "drawn": 2,
+    "lost": 4,
+    "goalsFor": 16,
+    "goalsAgainst": 11
+   },
+   {
+    "teamID": "tr-gb",
+    "played": 13,
+    "won": 4,
+    "drawn": 2,
+    "lost": 7,
+    "goalsFor": 14,
+    "goalsAgainst": 24
+   },
+   {
+    "teamID": "tr-amd",
+    "played": 13,
+    "won": 8,
+    "drawn": 2,
+    "lost": 3,
+    "goalsFor": 30,
+    "goalsAgainst": 18
+   },
+   {
     "teamID": "tr-cor",
-    "played": 11,
+    "played": 13,
     "won": 5,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 21,
-    "goalsAgainst": 21
+    "lost": 7,
+    "goalsFor": 23,
+    "goalsAgainst": 26
    },
    {
     "teamID": "tr-erz",
-    "played": 11,
+    "played": 13,
     "won": 4,
     "drawn": 2,
-    "lost": 5,
+    "lost": 7,
     "goalsFor": 10,
-    "goalsAgainst": 17
+    "goalsAgainst": 21
    }
   ],
   "playedResults": [
@@ -1259,143 +1259,281 @@
      "home": 3,
      "away": 0
     }
+   },
+   {
+    "fixture": {
+     "home": "tr-gb",
+     "away": "tr-gfk",
+     "round": 12
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-amd",
+     "away": "tr-riz",
+     "round": 12
+    },
+    "score": {
+     "home": 0,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-gs",
+     "away": "tr-sam",
+     "round": 12
+    },
+    "score": {
+     "home": 2,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-koc",
+     "away": "tr-fb",
+     "round": 12
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-erz",
+     "away": "tr-goz",
+     "round": 12
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-kas",
+     "away": "tr-aln",
+     "round": 12
+    },
+    "score": {
+     "home": 2,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-kon",
+     "away": "tr-bjk",
+     "round": 12
+    },
+    "score": {
+     "home": 2,
+     "away": 4
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-ts",
+     "away": "tr-eyp",
+     "round": 12
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-ibfk",
+     "away": "tr-cor",
+     "round": 12
+    },
+    "score": {
+     "home": 4,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-aln",
+     "away": "tr-kon",
+     "round": 13
+    },
+    "score": {
+     "home": 1,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-riz",
+     "away": "tr-kas",
+     "round": 13
+    },
+    "score": {
+     "home": 3,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-sam",
+     "away": "tr-gb",
+     "round": 13
+    },
+    "score": {
+     "home": 3,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-gfk",
+     "away": "tr-amd",
+     "round": 13
+    },
+    "score": {
+     "home": 1,
+     "away": 2
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-cor",
+     "away": "tr-koc",
+     "round": 13
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-eyp",
+     "away": "tr-ibfk",
+     "round": 13
+    },
+    "score": {
+     "home": 1,
+     "away": 5
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-fb",
+     "away": "tr-erz",
+     "round": 13
+    },
+    "score": {
+     "home": 3,
+     "away": 0
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-goz",
+     "away": "tr-ts",
+     "round": 13
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    }
+   },
+   {
+    "fixture": {
+     "home": "tr-bjk",
+     "away": "tr-gs",
+     "round": 13
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    }
    }
   ],
   "remainingFixtures": [
    {
-    "home": "tr-koc",
-    "away": "tr-gs",
-    "round": 12
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-fb",
-    "round": 12
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-amd",
-    "round": 12
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-ts",
-    "round": 12
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-cor",
-    "round": 12
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-goz",
-    "round": 12
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-gfk",
-    "round": 12
-   },
-   {
     "home": "tr-sam",
-    "away": "tr-bjk",
-    "round": 12
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-riz",
-    "round": 12
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-gb",
-    "round": 13
+    "away": "tr-ibfk",
+    "round": 14
    },
    {
     "home": "tr-aln",
-    "away": "tr-sam",
-    "round": 13
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-ibfk",
-    "round": 13
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-goz",
-    "round": 13
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-bjk",
-    "round": 13
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-gfk",
-    "round": 13
-   },
-   {
-    "home": "tr-fb",
     "away": "tr-kas",
-    "round": 13
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-cor",
-    "round": 13
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-koc",
-    "round": 13
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-sam",
     "round": 14
    },
    {
     "home": "tr-kon",
-    "away": "tr-gfk",
+    "away": "tr-erz",
+    "round": 14
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-koc",
+    "round": 14
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-goz",
     "round": 14
    },
    {
     "home": "tr-bjk",
-    "away": "tr-riz",
-    "round": 14
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-cor",
-    "round": 14
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-gb",
-    "round": 14
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-aln",
-    "round": 14
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-kas",
-    "round": 14
-   },
-   {
-    "home": "tr-koc",
     "away": "tr-ts",
     "round": 14
    },
    {
-    "home": "tr-erz",
-    "away": "tr-fb",
+    "home": "tr-fb",
+    "away": "tr-gs",
     "round": 14
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-eyp",
+    "round": 14
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-gb",
+    "round": 14
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-sam",
+    "round": 15
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-aln",
+    "round": 15
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-gfk",
+    "round": 15
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-bjk",
+    "round": 15
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-erz",
+    "round": 15
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-cor",
+    "round": 15
    },
    {
     "home": "tr-gs",
@@ -1403,78 +1541,33 @@
     "round": 15
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-bjk",
-    "round": 15
-   },
-   {
-    "home": "tr-ibfk",
+    "home": "tr-koc",
     "away": "tr-eyp",
     "round": 15
    },
    {
-    "home": "tr-cor",
-    "away": "tr-sam",
+    "home": "tr-gb",
+    "away": "tr-ts",
     "round": 15
    },
    {
-    "home": "tr-erz",
-    "away": "tr-gb",
-    "round": 15
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-goz",
-    "round": 15
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-fb",
-    "round": 15
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-aln",
-    "round": 15
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-koc",
-    "round": 15
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-aln",
+    "home": "tr-sam",
+    "away": "tr-gfk",
     "round": 16
    },
    {
-    "home": "tr-cor",
+    "home": "tr-gs",
     "away": "tr-bjk",
     "round": 16
    },
    {
-    "home": "tr-fb",
-    "away": "tr-ts",
-    "round": 16
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-amd",
-    "round": 16
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-goz",
-    "round": 16
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-koc",
-    "round": 16
-   },
-   {
-    "home": "tr-sam",
+    "home": "tr-aln",
     "away": "tr-riz",
+    "round": 16
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-cor",
     "round": 16
    },
    {
@@ -1483,38 +1576,63 @@
     "round": 16
    },
    {
-    "home": "tr-eyp",
+    "home": "tr-ts",
+    "away": "tr-goz",
+    "round": 16
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-amd",
+    "round": 16
+   },
+   {
+    "home": "tr-ibfk",
     "away": "tr-erz",
     "round": 16
    },
    {
-    "home": "tr-gs",
-    "away": "tr-ibfk",
-    "round": 17
+    "home": "tr-koc",
+    "away": "tr-gb",
+    "round": 16
    },
    {
-    "home": "tr-riz",
-    "away": "tr-kas",
-    "round": 17
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-koc",
-    "round": 17
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-cor",
+    "home": "tr-ts",
+    "away": "tr-sam",
     "round": 17
    },
    {
     "home": "tr-fb",
+    "away": "tr-koc",
+    "round": 17
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-eyp",
+    "round": 17
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-ibfk",
+    "round": 17
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-riz",
+    "round": 17
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-gfk",
+    "round": 17
+   },
+   {
+    "home": "tr-cor",
     "away": "tr-amd",
     "round": 17
    },
    {
     "home": "tr-bjk",
-    "away": "tr-ts",
+    "away": "tr-aln",
     "round": 17
    },
    {
@@ -1523,98 +1641,68 @@
     "round": 17
    },
    {
-    "home": "tr-gb",
+    "home": "tr-sam",
+    "away": "tr-koc",
+    "round": 18
+   },
+   {
+    "home": "tr-kas",
     "away": "tr-gfk",
-    "round": 17
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-sam",
-    "round": 17
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-gs",
     "round": 18
    },
    {
-    "home": "tr-bjk",
-    "away": "tr-kas",
+    "home": "tr-goz",
+    "away": "tr-bjk",
     "round": 18
    },
    {
-    "home": "tr-ts",
+    "home": "tr-cor",
+    "away": "tr-erz",
+    "round": 18
+   },
+   {
+    "home": "tr-gb",
     "away": "tr-eyp",
     "round": 18
    },
    {
     "home": "tr-kon",
-    "away": "tr-erz",
-    "round": 18
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-gfk",
-    "round": 18
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-sam",
-    "round": 18
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-koc",
+    "away": "tr-aln",
     "round": 18
    },
    {
     "home": "tr-riz",
+    "away": "tr-amd",
+    "round": 18
+   },
+   {
+    "home": "tr-gs",
     "away": "tr-ibfk",
     "round": 18
    },
    {
-    "home": "tr-cor",
-    "away": "tr-gb",
+    "home": "tr-ts",
+    "away": "tr-fb",
     "round": 18
    },
    {
-    "home": "tr-amd",
+    "home": "tr-sam",
+    "away": "tr-bjk",
+    "round": 19
+   },
+   {
+    "home": "tr-eyp",
     "away": "tr-gs",
     "round": 19
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-goz",
-    "round": 19
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-bjk",
-    "round": 19
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-eyp",
-    "round": 19
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-ts",
+    "home": "tr-fb",
+    "away": "tr-riz",
     "round": 19
    },
    {
     "home": "tr-kon",
-    "away": "tr-sam",
-    "round": 19
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-aln",
-    "round": 19
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-cor",
+    "away": "tr-goz",
     "round": 19
    },
    {
@@ -1623,43 +1711,53 @@
     "round": 19
    },
    {
-    "home": "tr-gs",
-    "away": "tr-gfk",
+    "home": "tr-aln",
+    "away": "tr-amd",
+    "round": 19
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-gb",
+    "round": 19
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-koc",
+    "round": 19
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-cor",
+    "round": 19
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-sam",
+    "round": 20
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-kon",
+    "round": 20
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-eyp",
     "round": 20
    },
    {
     "home": "tr-bjk",
-    "away": "tr-aln",
-    "round": 20
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-erz",
-    "round": 20
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-goz",
-    "round": 20
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-fb",
-    "round": 20
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-riz",
-    "round": 20
-   },
-   {
-    "home": "tr-cor",
     "away": "tr-amd",
     "round": 20
    },
    {
-    "home": "tr-eyp",
-    "away": "tr-kon",
+    "home": "tr-gfk",
+    "away": "tr-ts",
+    "round": 20
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-fb",
     "round": 20
    },
    {
@@ -1668,104 +1766,104 @@
     "round": 20
    },
    {
-    "home": "tr-gs",
+    "home": "tr-kas",
+    "away": "tr-gs",
+    "round": 20
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-aln",
+    "round": 20
+   },
+   {
+    "home": "tr-sam",
     "away": "tr-erz",
     "round": 21
    },
    {
-    "home": "tr-goz",
-    "away": "tr-ts",
+    "home": "tr-kas",
+    "away": "tr-fb",
     "round": 21
    },
    {
-    "home": "tr-riz",
-    "away": "tr-gfk",
+    "home": "tr-ts",
+    "away": "tr-koc",
+    "round": 21
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-riz",
+    "round": 21
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-eyp",
+    "round": 21
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-goz",
     "round": 21
    },
    {
     "home": "tr-amd",
-    "away": "tr-aln",
+    "away": "tr-gb",
     "round": 21
    },
    {
-    "home": "tr-kas",
-    "away": "tr-fb",
+    "home": "tr-ibfk",
+    "away": "tr-kon",
     "round": 21
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-ibfk",
-    "round": 21
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-cor",
-    "round": 21
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-eyp",
-    "round": 21
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-bjk",
-    "round": 21
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-bjk",
-    "round": 22
    },
    {
     "home": "tr-cor",
-    "away": "tr-goz",
-    "round": 22
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-kon",
-    "round": 22
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-amd",
-    "round": 22
-   },
-   {
-    "home": "tr-sam",
     "away": "tr-gfk",
+    "round": 21
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-sam",
     "round": 22
    },
    {
-    "home": "tr-ts",
-    "away": "tr-erz",
-    "round": 22
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-ibfk",
-    "round": 22
-   },
-   {
-    "home": "tr-aln",
+    "home": "tr-amd",
     "away": "tr-kas",
     "round": 22
    },
    {
-    "home": "tr-koc",
+    "home": "tr-aln",
+    "away": "tr-ibfk",
+    "round": 22
+   },
+   {
+    "home": "tr-bjk",
     "away": "tr-fb",
     "round": 22
    },
    {
     "home": "tr-gs",
-    "away": "tr-riz",
-    "round": 23
+    "away": "tr-gb",
+    "round": 22
    },
    {
-    "home": "tr-kon",
-    "away": "tr-fb",
-    "round": 23
+    "home": "tr-gfk",
+    "away": "tr-kon",
+    "round": 22
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-cor",
+    "round": 22
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-riz",
+    "round": 22
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-erz",
+    "round": 22
    },
    {
     "home": "tr-bjk",
@@ -1773,107 +1871,107 @@
     "round": 23
    },
    {
-    "home": "tr-goz",
-    "away": "tr-amd",
+    "home": "tr-eyp",
+    "away": "tr-fb",
+    "round": 23
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-cor",
+    "round": 23
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-ibfk",
+    "round": 23
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-gs",
+    "round": 23
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-gfk",
     "round": 23
    },
    {
     "home": "tr-ts",
-    "away": "tr-aln",
+    "away": "tr-amd",
     "round": 23
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-eyp",
+    "home": "tr-goz",
+    "away": "tr-kas",
     "round": 23
    },
    {
     "home": "tr-koc",
-    "away": "tr-gb",
-    "round": 23
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-cor",
-    "round": 23
-   },
-   {
-    "home": "tr-ibfk",
     "away": "tr-erz",
     "round": 23
    },
    {
-    "home": "tr-eyp",
-    "away": "tr-gs",
-    "round": 24
-   },
-   {
     "home": "tr-aln",
-    "away": "tr-fb",
-    "round": 24
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-koc",
-    "round": 24
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-gb",
-    "round": 24
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-kas",
-    "round": 24
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-bjk",
-    "round": 24
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-kon",
-    "round": 24
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-amd",
-    "round": 24
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-cor",
+    "away": "tr-sam",
     "round": 24
    },
    {
     "home": "tr-gs",
-    "away": "tr-eyp",
-    "round": 25
+    "away": "tr-ts",
+    "round": 24
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-amd",
+    "round": 24
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-kon",
+    "round": 24
    },
    {
     "home": "tr-fb",
-    "away": "tr-gb",
-    "round": 25
+    "away": "tr-cor",
+    "round": 24
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-sam",
-    "round": 25
+    "home": "tr-gb",
+    "away": "tr-goz",
+    "round": 24
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-riz",
+    "round": 24
    },
    {
     "home": "tr-ibfk",
     "away": "tr-bjk",
-    "round": 25
+    "round": 24
    },
    {
-    "home": "tr-goz",
+    "home": "tr-erz",
+    "away": "tr-gfk",
+    "round": 24
+   },
+   {
+    "home": "tr-sam",
     "away": "tr-aln",
     "round": 25
    },
    {
-    "home": "tr-kon",
+    "home": "tr-koc",
+    "away": "tr-gs",
+    "round": 25
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-kas",
+    "round": 25
+   },
+   {
+    "home": "tr-goz",
     "away": "tr-amd",
     "round": 25
    },
@@ -1883,418 +1981,428 @@
     "round": 25
    },
    {
-    "home": "tr-ts",
-    "away": "tr-kas",
-    "round": 25
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-cor",
-    "round": 25
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-gs",
-    "round": 26
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-sam",
-    "round": 26
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-amd",
-    "round": 26
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-ibfk",
-    "round": 26
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-kon",
-    "round": 26
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-riz",
-    "round": 26
-   },
-   {
     "home": "tr-cor",
-    "away": "tr-koc",
-    "round": 26
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-erz",
-    "round": 26
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-eyp",
-    "round": 26
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-gs",
-    "round": 27
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-erz",
-    "round": 27
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-eyp",
-    "round": 27
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-sam",
-    "round": 27
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-cor",
-    "round": 27
-   },
-   {
-    "home": "tr-aln",
     "away": "tr-ibfk",
-    "round": 27
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-kon",
-    "round": 27
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-gfk",
-    "round": 27
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-koc",
-    "round": 27
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-gs",
-    "round": 28
+    "round": 25
    },
    {
     "home": "tr-eyp",
-    "away": "tr-fb",
-    "round": 28
+    "away": "tr-ts",
+    "round": 25
    },
    {
     "home": "tr-bjk",
-    "away": "tr-goz",
-    "round": 28
+    "away": "tr-kon",
+    "round": 25
    },
    {
-    "home": "tr-gb",
+    "home": "tr-gfk",
+    "away": "tr-gb",
+    "round": 25
+   },
+   {
+    "home": "tr-kon",
     "away": "tr-sam",
-    "round": 28
+    "round": 26
    },
    {
-    "home": "tr-amd",
-    "away": "tr-kas",
-    "round": 28
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-aln",
-    "round": 28
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-ts",
-    "round": 28
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-erz",
-    "round": 28
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-cor",
-    "round": 28
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-gs",
-    "round": 29
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-eyp",
-    "round": 29
-   },
-   {
-    "home": "tr-aln",
+    "home": "tr-eyp",
     "away": "tr-gb",
-    "round": 29
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-bjk",
-    "round": 29
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-amd",
-    "round": 29
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-ibfk",
-    "round": 29
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-fb",
-    "round": 29
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-riz",
-    "round": 29
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-erz",
-    "round": 29
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-gs",
-    "round": 30
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-amd",
-    "round": 30
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-riz",
-    "round": 30
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-koc",
-    "round": 30
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-erz",
-    "round": 30
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-eyp",
-    "round": 30
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-kas",
-    "round": 30
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-bjk",
-    "round": 30
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-kon",
-    "round": 30
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-gs",
-    "round": 31
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-gfk",
-    "round": 31
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-ts",
-    "round": 31
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-riz",
-    "round": 31
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-kon",
-    "round": 31
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-eyp",
-    "round": 31
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-gb",
-    "round": 31
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-goz",
-    "round": 31
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-aln",
-    "round": 31
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-gs",
-    "round": 32
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-gfk",
-    "round": 32
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-ts",
-    "round": 32
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-ibfk",
-    "round": 32
+    "round": 26
    },
    {
     "home": "tr-riz",
+    "away": "tr-cor",
+    "round": 26
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-kas",
+    "round": 26
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-gfk",
+    "round": 26
+   },
+   {
+    "home": "tr-ibfk",
     "away": "tr-goz",
-    "round": 32
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-eyp",
-    "round": 32
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-gb",
-    "round": 32
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-amd",
-    "round": 32
+    "round": 26
    },
    {
     "home": "tr-koc",
-    "away": "tr-kon",
-    "round": 32
+    "away": "tr-aln",
+    "round": 26
    },
    {
     "home": "tr-gs",
-    "away": "tr-ts",
-    "round": 33
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-gfk",
-    "round": 33
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-koc",
-    "round": 33
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-gb",
-    "round": 33
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-bjk",
-    "round": 33
+    "away": "tr-erz",
+    "round": 26
    },
    {
     "home": "tr-fb",
+    "away": "tr-ts",
+    "round": 26
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-eyp",
+    "round": 27
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-amd",
+    "round": 27
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-gs",
+    "round": 27
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-bjk",
+    "round": 27
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-fb",
+    "round": 27
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-gfk",
+    "round": 27
+   },
+   {
+    "home": "tr-koc",
     "away": "tr-ibfk",
-    "round": 33
+    "round": 27
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-goz",
+    "round": 27
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-erz",
+    "round": 27
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-gs",
+    "round": 28
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-eyp",
+    "round": 28
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-goz",
+    "round": 28
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-gfk",
+    "round": 28
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-bjk",
+    "round": 28
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-amd",
+    "round": 28
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-gb",
+    "round": 28
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-aln",
+    "round": 28
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-kas",
+    "round": 28
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-riz",
+    "round": 29
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-eyp",
+    "round": 29
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-gfk",
+    "round": 29
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-amd",
+    "round": 29
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-fb",
+    "round": 29
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-aln",
+    "round": 29
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-koc",
+    "round": 29
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-ts",
+    "round": 29
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-cor",
+    "round": 29
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-sam",
+    "round": 30
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-kas",
+    "round": 30
    },
    {
     "home": "tr-cor",
     "away": "tr-kon",
-    "round": 33
+    "round": 30
    },
    {
-    "home": "tr-sam",
+    "home": "tr-gs",
+    "away": "tr-eyp",
+    "round": 30
+   },
+   {
+    "home": "tr-goz",
     "away": "tr-aln",
-    "round": 33
+    "round": 30
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-fb",
+    "round": 30
    },
    {
     "home": "tr-erz",
+    "away": "tr-koc",
+    "round": 30
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-riz",
+    "round": 30
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-ibfk",
+    "round": 30
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-sam",
+    "round": 31
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-gb",
+    "round": 31
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-bjk",
+    "round": 31
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-kon",
+    "round": 31
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-ibfk",
+    "round": 31
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-koc",
+    "round": 31
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-ts",
+    "round": 31
+   },
+   {
+    "home": "tr-amd",
     "away": "tr-goz",
+    "round": 31
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-gs",
+    "round": 31
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-sam",
+    "round": 32
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-kas",
+    "round": 32
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-fb",
+    "round": 32
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-riz",
+    "round": 32
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-ts",
+    "round": 32
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-bjk",
+    "round": 32
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-gs",
+    "round": 32
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-aln",
+    "round": 32
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-gb",
+    "round": 32
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-sam",
+    "round": 33
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-erz",
+    "round": 33
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-kon",
+    "round": 33
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-cor",
+    "round": 33
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-gs",
+    "round": 33
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-ts",
+    "round": 33
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-eyp",
+    "round": 33
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-bjk",
     "round": 33
    },
    {
     "home": "tr-gfk",
-    "away": "tr-gs",
+    "away": "tr-goz",
+    "round": 33
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-kas",
     "round": 34
    },
    {
-    "home": "tr-bjk",
-    "away": "tr-fb",
+    "home": "tr-ts",
+    "away": "tr-kon",
     "round": 34
    },
    {
-    "home": "tr-erz",
-    "away": "tr-ts",
-    "round": 34
-   },
-   {
-    "home": "tr-cor",
+    "home": "tr-riz",
     "away": "tr-ibfk",
     "round": 34
    },
    {
     "home": "tr-goz",
-    "away": "tr-sam",
-    "round": 34
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-kon",
-    "round": 34
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-kas",
+    "away": "tr-koc",
     "round": 34
    },
    {
     "home": "tr-amd",
-    "away": "tr-riz",
+    "away": "tr-cor",
     "round": 34
    },
    {
     "home": "tr-eyp",
+    "away": "tr-bjk",
+    "round": 34
+   },
+   {
+    "home": "tr-aln",
     "away": "tr-gb",
+    "round": 34
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-fb",
+    "round": 34
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-gs",
     "round": 34
    }
   ]

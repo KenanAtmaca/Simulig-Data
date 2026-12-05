@@ -1,6 +1,6 @@
 {
- "version": 2026111614,
- "generatedAt": "2026-11-16T14:12:05Z",
+ "version": 2026120506,
+ "generatedAt": "2026-12-05T06:47:12Z",
  "teams": {
   "tr-aln": [
    {
@@ -3782,6 +3782,16 @@
     "position": "MF"
    },
    {
+    "name": "Yeremy Pino",
+    "number": 10,
+    "position": "MF"
+   },
+   {
+    "name": "Dwight McNeil",
+    "number": 11,
+    "position": "MF"
+   },
+   {
     "name": "Daichi Kamada",
     "number": 18,
     "position": "MF"
@@ -3814,16 +3824,6 @@
    {
     "name": "Eddie Nketiah",
     "number": 9,
-    "position": "FW"
-   },
-   {
-    "name": "Yeremy Pino",
-    "number": 10,
-    "position": "FW"
-   },
-   {
-    "name": "Dwight McNeil",
-    "number": 11,
     "position": "FW"
    },
    {
@@ -3871,6 +3871,11 @@
     "position": "GK"
    },
    {
+    "name": "Ainsley Maitland-Niles",
+    "number": 2,
+    "position": "DF"
+   },
+   {
     "name": "Jarrad Branthwaite",
     "number": 4,
     "position": "DF"
@@ -3895,11 +3900,6 @@
     "name": "Vitalii Mykolenko",
     "number": 16,
     "position": "DF"
-   },
-   {
-    "name": "Ainsley Maitland-Niles",
-    "number": 2,
-    "position": "MF"
    },
    {
     "name": "Kiernan Dewsbury-Hall",
@@ -5268,7 +5268,7 @@
     "note": "on loan from Tottenham Hotspur"
    },
    {
-    "name": "Daniel Ballard",
+    "name": "Dan Ballard",
     "number": 5,
     "position": "DF"
    },
@@ -5736,13 +5736,18 @@
     "note": "vice-captain"
    },
    {
-    "name": "Johaneko Louis-Jean",
-    "number": 31,
+    "name": "Unai Egiluz",
+    "number": 27,
     "position": "DF"
    },
    {
-    "name": "Unai Egiluz",
-    "number": null,
+    "name": "Iker Monreal",
+    "number": 30,
+    "position": "DF"
+   },
+   {
+    "name": "Johaneko Louis-Jean",
+    "number": 31,
     "position": "DF"
    },
    {
@@ -5778,6 +5783,11 @@
    {
     "name": "Peio Canales",
     "number": 28,
+    "position": "MF"
+   },
+   {
+    "name": "Selton Sánchez",
+    "number": 44,
     "position": "MF"
    },
    {
@@ -7163,13 +7173,13 @@
     "note": "on loan from Napoli"
    },
    {
-    "name": "Ramón",
+    "name": "Ramón Enríquez",
     "number": 6,
     "position": "MF",
     "note": "captain"
    },
    {
-    "name": "Haitam",
+    "name": "Haitam Abaida",
     "number": 7,
     "position": "MF"
    },
@@ -15291,6 +15301,11 @@
     "position": "DF"
    },
    {
+    "name": "Kelyann Bezahaf",
+    "number": 74,
+    "position": "DF"
+   },
+   {
     "name": "Tochukwu Nnadi",
     "number": 6,
     "position": "MF"
@@ -15323,6 +15338,11 @@
    {
     "name": "Keyliane Abdallah",
     "number": 48,
+    "position": "MF"
+   },
+   {
+    "name": "Nouhoum Kamissoko",
+    "number": 71,
     "position": "MF"
    },
    {
@@ -17264,6 +17284,11 @@
     "position": "DF"
    },
    {
+    "name": "Thijs Kraaijeveld",
+    "number": 24,
+    "position": "DF"
+   },
+   {
     "name": "Givairo Read",
     "number": 26,
     "position": "DF"
@@ -17305,11 +17330,6 @@
     "position": "MF"
    },
    {
-    "name": "Thijs Kraaijeveld",
-    "number": 24,
-    "position": "MF"
-   },
-   {
     "name": "Oussama Targhalline",
     "number": 28,
     "position": "MF"
@@ -17345,13 +17365,13 @@
     "position": "FW"
    },
    {
-    "name": "Jivayno Zinhagel",
-    "number": 36,
+    "name": "Shaqueel van Persie",
+    "number": 49,
     "position": "FW"
    },
    {
-    "name": "Shaqueel van Persie",
-    "number": 49,
+    "name": "Jerayno Schaken",
+    "number": 57,
     "position": "FW"
    }
   ],
@@ -18028,11 +18048,6 @@
     "position": "MF"
    },
    {
-    "name": "Emre Mor",
-    "number": 7,
-    "position": "FW"
-   },
-   {
     "name": "Dušan Tadić",
     "number": 10,
     "position": "FW"
@@ -18439,11 +18454,6 @@
     "position": "MF"
    },
    {
-    "name": "Fabiano Rust",
-    "number": 19,
-    "position": "MF"
-   },
-   {
     "name": "Noach Shenkman",
     "number": 23,
     "position": "MF"
@@ -18469,6 +18479,11 @@
     "number": 11,
     "position": "FW",
     "note": "on loan from Sparta Rotterdam"
+   },
+   {
+    "name": "Fabiano Rust",
+    "number": 19,
+    "position": "FW"
    },
    {
     "name": "Fofin Turay",
@@ -21392,11 +21407,6 @@
     "position": "FW"
    },
    {
-    "name": "Samuel Alves",
-    "number": 67,
-    "position": "FW"
-   },
-   {
     "name": "Dario Špikić",
     "number": 77,
     "position": "FW"
@@ -21719,14 +21729,13 @@
    {
     "name": "Iván Fresneda",
     "number": 22,
-    "position": "DF",
-    "note": "4th captain"
+    "position": "DF"
    },
    {
     "name": "Gonçalo Inácio",
     "number": 25,
     "position": "DF",
-    "note": "captain"
+    "note": "3rd captain"
    },
    {
     "name": "Rodrigo Dias",
@@ -21742,7 +21751,7 @@
     "name": "Eduardo Quaresma",
     "number": 72,
     "position": "DF",
-    "note": "vice-captain"
+    "note": "4th captain"
    },
    {
     "name": "Eduardo Felicíssimo",
@@ -21757,7 +21766,8 @@
    {
     "name": "Sergi Altimira",
     "number": 5,
-    "position": "MF"
+    "position": "MF",
+    "note": "vice-captain"
    },
    {
     "name": "João Simões",
@@ -21808,7 +21818,7 @@
     "name": "Maximiliano Araújo",
     "number": 20,
     "position": "FW",
-    "note": "3rd captain"
+    "note": "5th captain"
    },
    {
     "name": "Jesse Derry",
@@ -21824,7 +21834,8 @@
    {
     "name": "Luis Suárez",
     "number": 97,
-    "position": "FW"
+    "position": "FW",
+    "note": "captain"
    }
   ],
   "tr1-bur": [

@@ -1,5 +1,5 @@
 {
- "version": 2026111614,
+ "version": 2026120506,
  "competitions": [
   {
    "id": "tr-superlig",
@@ -14,7 +14,7 @@
     "gd",
     "gf"
    ],
-   "goalFactor": 1.048
+   "goalFactor": 1.052
   },
   {
    "id": "tr-1lig",
@@ -29,7 +29,7 @@
     "gd",
     "gf"
    ],
-   "goalFactor": 1.042
+   "goalFactor": 1.036
   },
   {
    "id": "eng-premier",
@@ -37,7 +37,7 @@
    "short": "İngiltere",
    "format": "league",
    "teams": 20,
-   "goalFactor": 1.068,
+   "goalFactor": 1.076,
    "tiebreak": [
     "pts",
     "gd",
@@ -52,7 +52,7 @@
    "short": "İspanya",
    "format": "league",
    "teams": 20,
-   "goalFactor": 1.081,
+   "goalFactor": 1.094,
    "tiebreak": [
     "pts",
     "h2hPts",
@@ -67,7 +67,7 @@
    "short": "İtalya",
    "format": "league",
    "teams": 20,
-   "goalFactor": 1.011,
+   "goalFactor": 1.008,
    "tiebreak": [
     "pts",
     "h2hPts",
@@ -82,7 +82,7 @@
    "short": "Almanya",
    "format": "league",
    "teams": 18,
-   "goalFactor": 1.243,
+   "goalFactor": 1.259,
    "tiebreak": [
     "pts",
     "gd",
@@ -97,7 +97,7 @@
    "short": "Fransa",
    "format": "league",
    "teams": 18,
-   "goalFactor": 1.094,
+   "goalFactor": 1.109,
    "tiebreak": [
     "pts",
     "gd",
@@ -112,7 +112,7 @@
    "short": "Hollanda",
    "format": "league",
    "teams": 18,
-   "goalFactor": 1.298,
+   "goalFactor": 1.306,
    "tiebreak": [
     "pts",
     "gd",
@@ -127,7 +127,7 @@
    "short": "Portekiz",
    "format": "league",
    "teams": 18,
-   "goalFactor": 1.017,
+   "goalFactor": 1.018,
    "tiebreak": [
     "pts",
     "h2hPts",
@@ -159,7 +159,7 @@
    "competition": "tr-superlig",
    "kind": "club",
    "attack": 64,
-   "defence": 66,
+   "defence": 65,
    "colors": [
     "#F39200",
     "#00843D"
@@ -172,7 +172,7 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 75,
+   "attack": 73,
    "defence": 69,
    "colors": [
     "#00843D",
@@ -200,8 +200,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 74,
-   "defence": 71,
+   "attack": 75,
+   "defence": 70,
    "colors": [
     "#E35205",
     "#002855"
@@ -215,7 +215,7 @@
    "competition": "tr-superlig",
    "kind": "club",
    "attack": 67,
-   "defence": 68,
+   "defence": 66,
    "colors": [
     "#E30613",
     "#111111"
@@ -228,8 +228,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 67,
-   "defence": 71,
+   "attack": 65,
+   "defence": 69,
    "colors": [
     "#0055A4",
     "#FFFFFF"
@@ -257,7 +257,7 @@
    "competition": "tr-superlig",
    "kind": "club",
    "attack": 80,
-   "defence": 71,
+   "defence": 72,
    "colors": [
     "#0E1E5B",
     "#FFED00"
@@ -270,7 +270,7 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 81,
+   "attack": 80,
    "defence": 74,
    "colors": [
     "#A90432",
@@ -285,7 +285,7 @@
    "competition": "tr-superlig",
    "kind": "club",
    "attack": 63,
-   "defence": 63,
+   "defence": 64,
    "colors": [
     "#D71920",
     "#111111"
@@ -298,7 +298,7 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 63,
+   "attack": 62,
    "defence": 65,
    "colors": [
     "#E30613",
@@ -313,7 +313,7 @@
    "competition": "tr-superlig",
    "kind": "club",
    "attack": 70,
-   "defence": 70,
+   "defence": 71,
    "colors": [
     "#FFD100",
     "#E30613"
@@ -326,8 +326,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 65,
-   "defence": 70,
+   "attack": 66,
+   "defence": 69,
    "colors": [
     "#1B3C8C",
     "#FFFFFF"
@@ -340,8 +340,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 59,
-   "defence": 74,
+   "attack": 61,
+   "defence": 75,
    "colors": [
     "#00843D",
     "#111111"
@@ -354,7 +354,7 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 63,
+   "attack": 64,
    "defence": 69,
    "colors": [
     "#00843D",
@@ -368,8 +368,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 69,
-   "defence": 66,
+   "attack": 70,
+   "defence": 67,
    "colors": [
     "#00843D",
     "#0055A4"
@@ -396,8 +396,8 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 76,
-   "defence": 72,
+   "attack": 75,
+   "defence": 73,
    "colors": [
     "#6D1A36",
     "#5BC2E7"
@@ -410,7 +410,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 89,
+   "attack": 90,
    "defence": 97,
    "colors": [
     "#EF0107",
@@ -424,7 +424,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 87,
+   "attack": 86,
    "defence": 82,
    "colors": [
     "#670E36",
@@ -452,8 +452,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 85,
-   "defence": 84,
+   "attack": 88,
+   "defence": 85,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -466,8 +466,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 89,
-   "defence": 88,
+   "attack": 87,
+   "defence": 89,
    "colors": [
     "#0057B8",
     "#FFFFFF"
@@ -481,7 +481,7 @@
    "competition": "eng-premier",
    "kind": "club",
    "attack": 86,
-   "defence": 82,
+   "defence": 81,
    "colors": [
     "#034694",
     "#FFFFFF"
@@ -494,8 +494,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 78,
-   "defence": 79,
+   "attack": 79,
+   "defence": 78,
    "colors": [
     "#59CBE8",
     "#FFFFFF"
@@ -522,7 +522,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 82,
+   "attack": 81,
    "defence": 84,
    "colors": [
     "#003399",
@@ -550,7 +550,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 76,
+   "attack": 79,
    "defence": 84,
    "colors": [
     "#F5A12D",
@@ -564,8 +564,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 84,
-   "defence": 76,
+   "attack": 80,
+   "defence": 75,
    "colors": [
     "#3A64A3",
     "#FFFFFF"
@@ -578,8 +578,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 82,
-   "defence": 86,
+   "attack": 83,
+   "defence": 88,
    "colors": [
     "#FFFFFF",
     "#1D428A"
@@ -592,8 +592,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 88,
-   "defence": 85,
+   "attack": 89,
+   "defence": 86,
    "colors": [
     "#C8102E",
     "#F6EB61"
@@ -606,7 +606,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 93,
+   "attack": 92,
    "defence": 90,
    "colors": [
     "#6CABDD",
@@ -620,8 +620,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 90,
-   "defence": 82,
+   "attack": 89,
+   "defence": 79,
    "colors": [
     "#DA291C",
     "#FBE122"
@@ -634,8 +634,8 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 83,
-   "defence": 81,
+   "attack": 84,
+   "defence": 82,
    "colors": [
     "#241F20",
     "#FFFFFF"
@@ -649,7 +649,7 @@
    "competition": "eng-premier",
    "kind": "club",
    "attack": 84,
-   "defence": 87,
+   "defence": 86,
    "colors": [
     "#DD0000",
     "#FFFFFF"
@@ -662,7 +662,7 @@
    "country": "GB",
    "competition": "eng-premier",
    "kind": "club",
-   "attack": 81,
+   "attack": 79,
    "defence": 83,
    "colors": [
     "#EB172B",
@@ -677,7 +677,7 @@
    "competition": "eng-premier",
    "kind": "club",
    "attack": 80,
-   "defence": 84,
+   "defence": 86,
    "colors": [
     "#FFFFFF",
     "#132257"
@@ -690,8 +690,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 77,
-   "defence": 78,
+   "attack": 79,
+   "defence": 79,
    "colors": [
     "#0761AF",
     "#FFFFFF"
@@ -704,8 +704,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 79,
-   "defence": 80,
+   "attack": 80,
+   "defence": 79,
    "colors": [
     "#EE2523",
     "#FFFFFF"
@@ -718,7 +718,7 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 85,
+   "attack": 86,
    "defence": 85,
    "colors": [
     "#CB3524",
@@ -746,7 +746,7 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 84,
+   "attack": 82,
    "defence": 80,
    "colors": [
     "#00954C",
@@ -761,7 +761,7 @@
    "competition": "esp-laliga",
    "kind": "club",
    "attack": 77,
-   "defence": 83,
+   "defence": 82,
    "colors": [
     "#8AC3EE",
     "#FFFFFF"
@@ -789,7 +789,7 @@
    "competition": "esp-laliga",
    "kind": "club",
    "attack": 73,
-   "defence": 81,
+   "defence": 82,
    "colors": [
     "#007FC8",
     "#FFFFFF"
@@ -802,8 +802,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 67,
-   "defence": 85,
+   "attack": 66,
+   "defence": 83,
    "colors": [
     "#005999",
     "#FFFFFF"
@@ -816,8 +816,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 76,
-   "defence": 81,
+   "attack": 75,
+   "defence": 77,
    "colors": [
     "#0067B1",
     "#FFFFFF"
@@ -830,7 +830,7 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 79,
+   "attack": 77,
    "defence": 75,
    "colors": [
     "#B4053F",
@@ -844,8 +844,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 70,
-   "defence": 73,
+   "attack": 71,
+   "defence": 72,
    "colors": [
     "#0080C8",
     "#FFFFFF"
@@ -858,8 +858,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 77,
-   "defence": 77,
+   "attack": 76,
+   "defence": 78,
    "colors": [
     "#D91A21",
     "#0A346F"
@@ -886,7 +886,7 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 80,
+   "attack": 83,
    "defence": 68,
    "colors": [
     "#00843D",
@@ -900,8 +900,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 77,
-   "defence": 78,
+   "attack": 78,
+   "defence": 79,
    "colors": [
     "#FFFFFF",
     "#D81E05"
@@ -915,7 +915,7 @@
    "competition": "esp-laliga",
    "kind": "club",
    "attack": 84,
-   "defence": 75,
+   "defence": 74,
    "colors": [
     "#0067B1",
     "#FFFFFF"
@@ -928,8 +928,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 75,
-   "defence": 79,
+   "attack": 74,
+   "defence": 80,
    "colors": [
     "#FFFFFF",
     "#EE3524"
@@ -942,8 +942,8 @@
    "country": "ES",
    "competition": "esp-laliga",
    "kind": "club",
-   "attack": 77,
-   "defence": 80,
+   "attack": 76,
+   "defence": 82,
    "colors": [
     "#FFFFFF",
     "#E53027"
@@ -957,7 +957,7 @@
    "competition": "esp-laliga",
    "kind": "club",
    "attack": 87,
-   "defence": 82,
+   "defence": 83,
    "colors": [
     "#FFE667",
     "#005187"
@@ -970,8 +970,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 80,
-   "defence": 80,
+   "attack": 82,
+   "defence": 78,
    "colors": [
     "#1E71B8",
     "#111111"
@@ -984,7 +984,7 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 80,
+   "attack": 79,
    "defence": 80,
    "colors": [
     "#1A2F48",
@@ -998,8 +998,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 74,
-   "defence": 77,
+   "attack": 73,
+   "defence": 78,
    "colors": [
     "#B01028",
     "#002350"
@@ -1013,7 +1013,7 @@
    "competition": "ita-seriea",
    "kind": "club",
    "attack": 84,
-   "defence": 88,
+   "defence": 89,
    "colors": [
     "#003DA5",
     "#FFFFFF"
@@ -1026,8 +1026,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 78,
-   "defence": 77,
+   "attack": 77,
+   "defence": 78,
    "colors": [
     "#482E92",
     "#FFFFFF"
@@ -1041,7 +1041,7 @@
    "competition": "ita-seriea",
    "kind": "club",
    "attack": 86,
-   "defence": 72,
+   "defence": 71,
    "colors": [
     "#FFD200",
     "#0055A4"
@@ -1068,8 +1068,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 94,
-   "defence": 86,
+   "attack": 95,
+   "defence": 84,
    "colors": [
     "#0068A8",
     "#111111"
@@ -1083,7 +1083,7 @@
    "competition": "ita-seriea",
    "kind": "club",
    "attack": 82,
-   "defence": 88,
+   "defence": 87,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -1096,7 +1096,7 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 79,
+   "attack": 80,
    "defence": 83,
    "colors": [
     "#87D8F7",
@@ -1124,8 +1124,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 82,
-   "defence": 83,
+   "attack": 83,
+   "defence": 84,
    "colors": [
     "#FB090B",
     "#111111"
@@ -1152,8 +1152,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 83,
-   "defence": 85,
+   "attack": 82,
+   "defence": 86,
    "colors": [
     "#12A0D7",
     "#FFFFFF"
@@ -1167,7 +1167,7 @@
    "competition": "ita-seriea",
    "kind": "club",
    "attack": 67,
-   "defence": 78,
+   "defence": 77,
    "colors": [
     "#FFD200",
     "#0055A4"
@@ -1180,8 +1180,8 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 89,
-   "defence": 86,
+   "attack": 90,
+   "defence": 85,
    "colors": [
     "#8E1F2F",
     "#F0BC42"
@@ -1194,7 +1194,7 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 78,
+   "attack": 77,
    "defence": 74,
    "colors": [
     "#00A752",
@@ -1223,7 +1223,7 @@
    "competition": "ita-seriea",
    "kind": "club",
    "attack": 76,
-   "defence": 75,
+   "defence": 76,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -1236,7 +1236,7 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 76,
+   "attack": 74,
    "defence": 73,
    "colors": [
     "#111111",
@@ -1250,8 +1250,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 79,
-   "defence": 74,
+   "attack": 81,
+   "defence": 75,
    "colors": [
     "#BA3733",
     "#46714D"
@@ -1264,7 +1264,7 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 97,
+   "attack": 96,
    "defence": 88,
    "colors": [
     "#DC052D",
@@ -1278,8 +1278,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 82,
-   "defence": 89,
+   "attack": 81,
+   "defence": 88,
    "colors": [
     "#FDE100",
     "#111111"
@@ -1293,7 +1293,7 @@
    "competition": "ger-bundesliga",
    "kind": "club",
    "attack": 80,
-   "defence": 74,
+   "defence": 75,
    "colors": [
     "#E1000F",
     "#111111"
@@ -1306,8 +1306,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 79,
-   "defence": 74,
+   "attack": 76,
+   "defence": 73,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -1320,8 +1320,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 75,
-   "defence": 76,
+   "attack": 76,
+   "defence": 78,
    "colors": [
     "#ED1C24",
     "#FFFFFF"
@@ -1334,8 +1334,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 79,
-   "defence": 81,
+   "attack": 78,
+   "defence": 82,
    "colors": [
     "#E30613",
     "#111111"
@@ -1348,8 +1348,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 72,
-   "defence": 77,
+   "attack": 71,
+   "defence": 79,
    "colors": [
     "#0A3F86",
     "#FFFFFF"
@@ -1362,7 +1362,7 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 82,
+   "attack": 80,
    "defence": 78,
    "colors": [
     "#1961B5",
@@ -1376,8 +1376,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 84,
-   "defence": 80,
+   "attack": 85,
+   "defence": 81,
    "colors": [
     "#E32221",
     "#111111"
@@ -1404,8 +1404,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 78,
-   "defence": 78,
+   "attack": 77,
+   "defence": 77,
    "colors": [
     "#C3141E",
     "#FFFFFF"
@@ -1418,8 +1418,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 70,
-   "defence": 78,
+   "attack": 76,
+   "defence": 76,
    "colors": [
     "#0055A4",
     "#111111"
@@ -1432,7 +1432,7 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 86,
+   "attack": 88,
    "defence": 81,
    "colors": [
     "#DD0741",
@@ -1447,7 +1447,7 @@
    "competition": "ger-bundesliga",
    "kind": "club",
    "attack": 67,
-   "defence": 78,
+   "defence": 73,
    "colors": [
     "#004D9D",
     "#FFFFFF"
@@ -1460,7 +1460,7 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 85,
+   "attack": 84,
    "defence": 79,
    "colors": [
     "#FFFFFF",
@@ -1474,8 +1474,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 71,
-   "defence": 76,
+   "attack": 70,
+   "defence": 75,
    "colors": [
     "#EB1923",
     "#FFFFFF"
@@ -1488,8 +1488,8 @@
    "country": "DE",
    "competition": "ger-bundesliga",
    "kind": "club",
-   "attack": 74,
-   "defence": 79,
+   "attack": 75,
+   "defence": 78,
    "colors": [
     "#1D9053",
     "#FFFFFF"
@@ -1502,8 +1502,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 65,
-   "defence": 71,
+   "attack": 64,
+   "defence": 69,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -1516,7 +1516,7 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 69,
+   "attack": 68,
    "defence": 72,
    "colors": [
     "#FFFFFF",
@@ -1531,7 +1531,7 @@
    "competition": "fra-ligue1",
    "kind": "club",
    "attack": 75,
-   "defence": 73,
+   "defence": 74,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1544,8 +1544,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 69,
-   "defence": 72,
+   "attack": 67,
+   "defence": 70,
    "colors": [
     "#5EB6E4",
     "#1A2B4C"
@@ -1558,8 +1558,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 71,
-   "defence": 68,
+   "attack": 75,
+   "defence": 70,
    "colors": [
     "#E30613",
     "#FFD200"
@@ -1586,8 +1586,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 73,
-   "defence": 81,
+   "attack": 72,
+   "defence": 82,
    "colors": [
     "#E01E13",
     "#1A2B4C"
@@ -1601,7 +1601,7 @@
    "competition": "fra-ligue1",
    "kind": "club",
    "attack": 71,
-   "defence": 77,
+   "defence": 78,
    "colors": [
     "#F58113",
     "#111111"
@@ -1614,7 +1614,7 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 76,
+   "attack": 75,
    "defence": 79,
    "colors": [
     "#FFFFFF",
@@ -1628,8 +1628,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 80,
-   "defence": 72,
+   "attack": 79,
+   "defence": 71,
    "colors": [
     "#2FAEE0",
     "#FFFFFF"
@@ -1643,7 +1643,7 @@
    "competition": "fra-ligue1",
    "kind": "club",
    "attack": 77,
-   "defence": 74,
+   "defence": 75,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1656,7 +1656,7 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 70,
+   "attack": 72,
    "defence": 71,
    "colors": [
     "#E30613",
@@ -1671,7 +1671,7 @@
    "competition": "fra-ligue1",
    "kind": "club",
    "attack": 76,
-   "defence": 78,
+   "defence": 79,
    "colors": [
     "#1A2B4C",
     "#FFFFFF"
@@ -1713,7 +1713,7 @@
    "competition": "fra-ligue1",
    "kind": "club",
    "attack": 78,
-   "defence": 72,
+   "defence": 73,
    "colors": [
     "#0095DA",
     "#FFFFFF"
@@ -1740,8 +1740,8 @@
    "country": "FR",
    "competition": "fra-ligue1",
    "kind": "club",
-   "attack": 67,
-   "defence": 72,
+   "attack": 68,
+   "defence": 71,
    "colors": [
     "#0055A4",
     "#FFFFFF"
@@ -1768,8 +1768,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 76,
-   "defence": 77,
+   "attack": 75,
+   "defence": 78,
    "colors": [
     "#D2122E",
     "#FFFFFF"
@@ -1796,8 +1796,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 64,
-   "defence": 67,
+   "attack": 65,
+   "defence": 66,
    "colors": [
     "#00843D",
     "#FFD200"
@@ -1810,8 +1810,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 65,
-   "defence": 68,
+   "attack": 66,
+   "defence": 69,
    "colors": [
     "#E30613",
     "#111111"
@@ -1824,8 +1824,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 79,
-   "defence": 77,
+   "attack": 78,
+   "defence": 76,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1852,7 +1852,7 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 70,
+   "attack": 69,
    "defence": 70,
    "colors": [
     "#E30613",
@@ -1894,7 +1894,7 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 75,
+   "attack": 74,
    "defence": 71,
    "colors": [
     "#E30613",
@@ -1909,7 +1909,7 @@
    "competition": "ned-eredivisie",
    "kind": "club",
    "attack": 85,
-   "defence": 75,
+   "defence": 76,
    "colors": [
     "#ED1C24",
     "#FFFFFF"
@@ -1923,7 +1923,7 @@
    "competition": "ned-eredivisie",
    "kind": "club",
    "attack": 68,
-   "defence": 67,
+   "defence": 66,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1936,8 +1936,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 69,
-   "defence": 69,
+   "attack": 68,
+   "defence": 68,
    "colors": [
     "#FFFFFF",
     "#E30613"
@@ -1950,8 +1950,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 77,
-   "defence": 81,
+   "attack": 76,
+   "defence": 82,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1964,8 +1964,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 70,
-   "defence": 71,
+   "attack": 71,
+   "defence": 69,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -1978,8 +1978,8 @@
    "country": "NL",
    "competition": "ned-eredivisie",
    "kind": "club",
-   "attack": 60,
-   "defence": 60,
+   "attack": 59,
+   "defence": 61,
    "colors": [
     "#E30613",
     "#0055A4"
@@ -2006,8 +2006,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 68,
-   "defence": 67,
+   "attack": 69,
+   "defence": 66,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -2020,7 +2020,7 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 67,
+   "attack": 68,
    "defence": 67,
    "colors": [
     "#E30613",
@@ -2034,8 +2034,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 71,
-   "defence": 67,
+   "attack": 70,
+   "defence": 68,
    "colors": [
     "#FFD200",
     "#0055A4"
@@ -2048,8 +2048,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 83,
-   "defence": 78,
+   "attack": 84,
+   "defence": 79,
    "colors": [
     "#E83030",
     "#FFFFFF"
@@ -2077,7 +2077,7 @@
    "competition": "por-liga",
    "kind": "club",
    "attack": 70,
-   "defence": 63,
+   "defence": 62,
    "colors": [
     "#FFD200",
     "#0055A4"
@@ -2104,8 +2104,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 68,
-   "defence": 74,
+   "attack": 67,
+   "defence": 72,
    "colors": [
     "#0055A4",
     "#FFFFFF"
@@ -2118,7 +2118,7 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 69,
+   "attack": 70,
    "defence": 73,
    "colors": [
     "#E30613",
@@ -2132,8 +2132,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 69,
-   "defence": 69,
+   "attack": 68,
+   "defence": 70,
    "colors": [
     "#FFFFFF",
     "#111111"
@@ -2189,7 +2189,7 @@
    "competition": "por-liga",
    "kind": "club",
    "attack": 80,
-   "defence": 84,
+   "defence": 85,
    "colors": [
     "#00428C",
     "#FFFFFF"
@@ -2202,8 +2202,8 @@
    "country": "PT",
    "competition": "por-liga",
    "kind": "club",
-   "attack": 62,
-   "defence": 62,
+   "attack": 61,
+   "defence": 63,
    "colors": [
     "#00843D",
     "#FFFFFF"
@@ -2245,7 +2245,7 @@
    "competition": "por-liga",
    "kind": "club",
    "attack": 84,
-   "defence": 78,
+   "defence": 77,
    "colors": [
     "#008057",
     "#FFFFFF"
@@ -2258,8 +2258,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 73,
-   "defence": 70,
+   "attack": 71,
+   "defence": 71,
    "colors": [
     "#00843D",
     "#FFFFFF"
@@ -2286,8 +2286,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 60,
-   "defence": 66,
+   "attack": 59,
+   "defence": 63,
    "colors": [
     "#E30613",
     "#0055A4"
@@ -2300,8 +2300,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 61,
-   "defence": 68,
+   "attack": 59,
+   "defence": 63,
    "colors": [
     "#E30613",
     "#FFD200"
@@ -2314,8 +2314,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 70,
-   "defence": 56,
+   "attack": 71,
+   "defence": 57,
    "colors": [
     "#E30613",
     "#111111"
@@ -2328,8 +2328,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 69,
-   "defence": 64,
+   "attack": 68,
+   "defence": 65,
    "colors": [
     "#6A1B9A",
     "#FFFFFF"
@@ -2342,7 +2342,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 64,
+   "attack": 65,
    "defence": 69,
    "colors": [
     "#00843D",
@@ -2356,7 +2356,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 61,
+   "attack": 63,
    "defence": 62,
    "colors": [
     "#E30613",
@@ -2370,7 +2370,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 61,
+   "attack": 59,
    "defence": 66,
    "colors": [
     "#C8102E",
@@ -2399,7 +2399,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 61,
-   "defence": 53,
+   "defence": 55,
    "colors": [
     "#0055A4",
     "#FFFFFF"
@@ -2412,8 +2412,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 59,
-   "defence": 65,
+   "attack": 60,
+   "defence": 63,
    "colors": [
     "#E30613",
     "#0E1E5B"
@@ -2427,7 +2427,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 55,
-   "defence": 64,
+   "defence": 63,
    "colors": [
     "#0E1E5B",
     "#FFFFFF"
@@ -2440,7 +2440,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 59,
+   "attack": 58,
    "defence": 59,
    "colors": [
     "#E30613",
@@ -2455,7 +2455,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 57,
-   "defence": 67,
+   "defence": 65,
    "colors": [
     "#E30613",
     "#0055A4"
@@ -2469,7 +2469,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 59,
-   "defence": 63,
+   "defence": 62,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -2482,8 +2482,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 62,
-   "defence": 59,
+   "attack": 63,
+   "defence": 58,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -2496,8 +2496,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 57,
-   "defence": 60,
+   "attack": 55,
+   "defence": 58,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -2510,8 +2510,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 59,
-   "defence": 54,
+   "attack": 57,
+   "defence": 55,
    "colors": [
     "#FFD100",
     "#111111"
@@ -2524,7 +2524,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 55,
+   "attack": 53,
    "defence": 54,
    "colors": [
     "#E30613",
@@ -2538,8 +2538,8 @@
    "country": "FR",
    "competition": "national",
    "kind": "national",
-   "attack": 89,
-   "defence": 84,
+   "attack": 88,
+   "defence": 83,
    "colors": [
     "#002395",
     "#ED2939"
@@ -2552,8 +2552,8 @@
    "country": "ES",
    "competition": "national",
    "kind": "national",
-   "attack": 92,
-   "defence": 91,
+   "attack": 91,
+   "defence": 89,
    "colors": [
     "#C60B1E",
     "#FFC400"
@@ -2566,7 +2566,7 @@
    "country": "GB",
    "competition": "national",
    "kind": "national",
-   "attack": 90,
+   "attack": 91,
    "defence": 84,
    "colors": [
     "#FFFFFF",
@@ -2580,8 +2580,8 @@
    "country": "AR",
    "competition": "national",
    "kind": "national",
-   "attack": 92,
-   "defence": 94,
+   "attack": 93,
+   "defence": 93,
    "colors": [
     "#74ACDF",
     "#FFFFFF"
@@ -2594,8 +2594,8 @@
    "country": "BR",
    "competition": "national",
    "kind": "national",
-   "attack": 89,
-   "defence": 84,
+   "attack": 91,
+   "defence": 82,
    "colors": [
     "#FFDF00",
     "#009C3B"
@@ -2609,7 +2609,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 88,
-   "defence": 85,
+   "defence": 81,
    "colors": [
     "#DA291C",
     "#046A38"
@@ -2622,8 +2622,8 @@
    "country": "DE",
    "competition": "national",
    "kind": "national",
-   "attack": 87,
-   "defence": 80,
+   "attack": 89,
+   "defence": 82,
    "colors": [
     "#FFFFFF",
     "#111111"
@@ -2636,8 +2636,8 @@
    "country": "NL",
    "competition": "national",
    "kind": "national",
-   "attack": 89,
-   "defence": 78,
+   "attack": 90,
+   "defence": 76,
    "colors": [
     "#F36C21",
     "#FFFFFF"
@@ -2650,8 +2650,8 @@
    "country": "IT",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 76,
+   "attack": 83,
+   "defence": 75,
    "colors": [
     "#0064AA",
     "#FFFFFF"
@@ -2664,8 +2664,8 @@
    "country": "BE",
    "competition": "national",
    "kind": "national",
-   "attack": 85,
-   "defence": 79,
+   "attack": 86,
+   "defence": 80,
    "colors": [
     "#E30613",
     "#FDDA24"
@@ -2692,8 +2692,8 @@
    "country": "UY",
    "competition": "national",
    "kind": "national",
-   "attack": 79,
-   "defence": 87,
+   "attack": 81,
+   "defence": 89,
    "colors": [
     "#5CBFEB",
     "#FFFFFF"
@@ -2707,7 +2707,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 78,
-   "defence": 69,
+   "defence": 70,
    "colors": [
     "#E30A17",
     "#FFFFFF"
@@ -2721,7 +2721,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 80,
-   "defence": 71,
+   "defence": 72,
    "colors": [
     "#FF0000",
     "#FFFFFF"
@@ -2748,8 +2748,8 @@
    "country": "CO",
    "competition": "national",
    "kind": "national",
-   "attack": 84,
-   "defence": 89,
+   "attack": 83,
+   "defence": 91,
    "colors": [
     "#FCD116",
     "#003893"
@@ -2762,8 +2762,8 @@
    "country": "DK",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 76,
+   "attack": 82,
+   "defence": 75,
    "colors": [
     "#C8102E",
     "#FFFFFF"
@@ -2776,8 +2776,8 @@
    "country": "JP",
    "competition": "national",
    "kind": "national",
-   "attack": 84,
-   "defence": 83,
+   "attack": 85,
+   "defence": 81,
    "colors": [
     "#000555",
     "#FFFFFF"
@@ -2790,8 +2790,8 @@
    "country": "CH",
    "competition": "national",
    "kind": "national",
-   "attack": 85,
-   "defence": 80,
+   "attack": 84,
+   "defence": 82,
    "colors": [
     "#D52B1E",
     "#FFFFFF"
@@ -2804,8 +2804,8 @@
    "country": "SN",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 79,
+   "attack": 83,
+   "defence": 77,
    "colors": [
     "#00853F",
     "#FDEF42"
@@ -2818,8 +2818,8 @@
    "country": "US",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 70,
+   "attack": 82,
+   "defence": 72,
    "colors": [
     "#FFFFFF",
     "#0A3161"
@@ -2833,7 +2833,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 77,
-   "defence": 80,
+   "defence": 79,
    "colors": [
     "#006847",
     "#CE1126"
@@ -2847,7 +2847,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 77,
-   "defence": 74,
+   "defence": 73,
    "colors": [
     "#C60C30",
     "#FFFFFF"
@@ -2874,8 +2874,8 @@
    "country": "AT",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 74,
+   "attack": 79,
+   "defence": 75,
    "colors": [
     "#ED2939",
     "#FFFFFF"
@@ -2888,8 +2888,8 @@
    "country": "EC",
    "competition": "national",
    "kind": "national",
-   "attack": 69,
-   "defence": 94,
+   "attack": 70,
+   "defence": 95,
    "colors": [
     "#FFDD00",
     "#034EA2"
@@ -2902,7 +2902,7 @@
    "country": "RS",
    "competition": "national",
    "kind": "national",
-   "attack": 69,
+   "attack": 68,
    "defence": 72,
    "colors": [
     "#C6363C",
@@ -2930,7 +2930,7 @@
    "country": "PL",
    "competition": "national",
    "kind": "national",
-   "attack": 74,
+   "attack": 73,
    "defence": 70,
    "colors": [
     "#FFFFFF",
@@ -2944,8 +2944,8 @@
    "country": "UA",
    "competition": "national",
    "kind": "national",
-   "attack": 74,
-   "defence": 69,
+   "attack": 73,
+   "defence": 70,
    "colors": [
     "#FFD500",
     "#005BBB"
@@ -2958,7 +2958,7 @@
    "country": "CZ",
    "competition": "national",
    "kind": "national",
-   "attack": 73,
+   "attack": 72,
    "defence": 68,
    "colors": [
     "#D7141A",
@@ -2972,8 +2972,8 @@
    "country": "GB",
    "competition": "national",
    "kind": "national",
-   "attack": 74,
-   "defence": 73,
+   "attack": 73,
+   "defence": 71,
    "colors": [
     "#005EB8",
     "#FFFFFF"
@@ -2986,8 +2986,8 @@
    "country": "IR",
    "competition": "national",
    "kind": "national",
-   "attack": 78,
-   "defence": 76,
+   "attack": 77,
+   "defence": 77,
    "colors": [
     "#FFFFFF",
     "#DA0000"
@@ -3000,7 +3000,7 @@
    "country": "PY",
    "competition": "national",
    "kind": "national",
-   "attack": 72,
+   "attack": 76,
    "defence": 84,
    "colors": [
     "#D52B1E",
@@ -3014,8 +3014,8 @@
    "country": "CA",
    "competition": "national",
    "kind": "national",
-   "attack": 76,
-   "defence": 77,
+   "attack": 78,
+   "defence": 76,
    "colors": [
     "#FF0000",
     "#FFFFFF"
@@ -3028,8 +3028,8 @@
    "country": "EG",
    "competition": "national",
    "kind": "national",
-   "attack": 73,
-   "defence": 79,
+   "attack": 74,
+   "defence": 81,
    "colors": [
     "#CE1126",
     "#111111"
@@ -3042,8 +3042,8 @@
    "country": "DZ",
    "competition": "national",
    "kind": "national",
-   "attack": 81,
-   "defence": 73,
+   "attack": 79,
+   "defence": 72,
    "colors": [
     "#006233",
     "#FFFFFF"
@@ -3057,7 +3057,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 74,
-   "defence": 82,
+   "defence": 81,
    "colors": [
     "#F77F00",
     "#009E60"
@@ -3070,8 +3070,8 @@
    "country": "NG",
    "competition": "national",
    "kind": "national",
-   "attack": 79,
-   "defence": 73,
+   "attack": 78,
+   "defence": 74,
    "colors": [
     "#008751",
     "#FFFFFF"
@@ -3084,8 +3084,8 @@
    "country": "CM",
    "competition": "national",
    "kind": "national",
-   "attack": 69,
-   "defence": 76,
+   "attack": 70,
+   "defence": 77,
    "colors": [
     "#007A5E",
     "#CE1126"
@@ -3099,7 +3099,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 67,
-   "defence": 69,
+   "defence": 70,
    "colors": [
     "#FCD116",
     "#006B3F"
@@ -3112,8 +3112,8 @@
    "country": "TN",
    "competition": "national",
    "kind": "national",
-   "attack": 69,
-   "defence": 69,
+   "attack": 68,
+   "defence": 68,
    "colors": [
     "#E70013",
     "#FFFFFF"
@@ -3126,8 +3126,8 @@
    "country": "SA",
    "competition": "national",
    "kind": "national",
-   "attack": 65,
-   "defence": 75,
+   "attack": 66,
+   "defence": 74,
    "colors": [
     "#006C35",
     "#FFFFFF"
@@ -3140,7 +3140,7 @@
    "country": "QA",
    "competition": "national",
    "kind": "national",
-   "attack": 65,
+   "attack": 64,
    "defence": 61,
    "colors": [
     "#8A1538",
@@ -3154,7 +3154,7 @@
    "country": "UZ",
    "competition": "national",
    "kind": "national",
-   "attack": 72,
+   "attack": 73,
    "defence": 70,
    "colors": [
     "#1EB53A",
@@ -3169,7 +3169,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 75,
-   "defence": 66,
+   "defence": 67,
    "colors": [
     "#CE1126",
     "#007A3D"
@@ -3182,8 +3182,8 @@
    "country": "PA",
    "competition": "national",
    "kind": "national",
-   "attack": 71,
-   "defence": 70,
+   "attack": 70,
+   "defence": 72,
    "colors": [
     "#DA121A",
     "#072357"
@@ -3197,7 +3197,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 77,
-   "defence": 64,
+   "defence": 65,
    "colors": [
     "#FFFFFF",
     "#111111"
@@ -3210,8 +3210,8 @@
    "country": "HU",
    "competition": "national",
    "kind": "national",
-   "attack": 69,
-   "defence": 73,
+   "attack": 70,
+   "defence": 74,
    "colors": [
     "#CE2939",
     "#477050"
@@ -3224,8 +3224,8 @@
    "country": "GR",
    "competition": "national",
    "kind": "national",
-   "attack": 77,
-   "defence": 80,
+   "attack": 74,
+   "defence": 76,
    "colors": [
     "#0D5EAF",
     "#FFFFFF"
@@ -3238,8 +3238,8 @@
    "country": "SK",
    "competition": "national",
    "kind": "national",
-   "attack": 70,
-   "defence": 70,
+   "attack": 71,
+   "defence": 68,
    "colors": [
     "#0B4EA2",
     "#EE1C25"
