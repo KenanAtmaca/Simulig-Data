@@ -2,7 +2,7 @@
  "isSample": false,
  "season": "2026-27",
  "officialWeek": 13,
- "updatedAt": "2026-12-05T06:45:39Z",
+ "updatedAt": "2026-12-07T17:45:37Z",
  "state": {
   "competitionID": "tr-superlig",
   "week": 13,
@@ -1461,23 +1461,18 @@
   ],
   "remainingFixtures": [
    {
-    "home": "tr-sam",
-    "away": "tr-ibfk",
-    "round": 14
-   },
-   {
     "home": "tr-aln",
-    "away": "tr-kas",
+    "away": "tr-amd",
     "round": 14
    },
    {
-    "home": "tr-kon",
-    "away": "tr-erz",
+    "home": "tr-bjk",
+    "away": "tr-sam",
     "round": 14
    },
    {
-    "home": "tr-amd",
-    "away": "tr-koc",
+    "home": "tr-kas",
+    "away": "tr-gfk",
     "round": 14
    },
    {
@@ -1486,508 +1481,483 @@
     "round": 14
    },
    {
-    "home": "tr-bjk",
-    "away": "tr-ts",
+    "home": "tr-ts",
+    "away": "tr-kon",
     "round": 14
    },
    {
-    "home": "tr-fb",
-    "away": "tr-gs",
+    "home": "tr-erz",
+    "away": "tr-fb",
     "round": 14
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-eyp",
-    "round": 14
-   },
-   {
-    "home": "tr-riz",
+    "home": "tr-koc",
     "away": "tr-gb",
     "round": 14
    },
    {
-    "home": "tr-amd",
-    "away": "tr-sam",
-    "round": 15
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-aln",
-    "round": 15
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-gfk",
-    "round": 15
+    "home": "tr-gs",
+    "away": "tr-ibfk",
+    "round": 14
    },
    {
     "home": "tr-riz",
-    "away": "tr-bjk",
-    "round": 15
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-erz",
-    "round": 15
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-cor",
-    "round": 15
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-kon",
-    "round": 15
-   },
-   {
-    "home": "tr-koc",
     "away": "tr-eyp",
+    "round": 14
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-amd",
     "round": 15
    },
    {
-    "home": "tr-gb",
-    "away": "tr-ts",
+    "home": "tr-cor",
+    "away": "tr-gb",
+    "round": 15
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-bjk",
     "round": 15
    },
    {
     "home": "tr-sam",
     "away": "tr-gfk",
-    "round": 16
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-bjk",
-    "round": 16
+    "round": 15
    },
    {
     "home": "tr-aln",
+    "away": "tr-gs",
+    "round": 15
+   },
+   {
+    "home": "tr-erz",
     "away": "tr-riz",
+    "round": 15
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-fb",
+    "round": 15
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-koc",
+    "round": 15
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-kas",
+    "round": 15
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-gs",
+    "round": 16
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-riz",
+    "round": 16
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-gfk",
+    "round": 16
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-kon",
+    "round": 16
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-cor",
     "round": 16
    },
    {
     "home": "tr-eyp",
-    "away": "tr-cor",
-    "round": 16
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-kas",
+    "away": "tr-fb",
     "round": 16
    },
    {
     "home": "tr-ts",
-    "away": "tr-goz",
+    "away": "tr-aln",
     "round": 16
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-amd",
-    "round": 16
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-erz",
-    "round": 16
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-gb",
-    "round": 16
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-sam",
-    "round": 17
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-koc",
-    "round": 17
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-eyp",
-    "round": 17
    },
    {
     "home": "tr-erz",
     "away": "tr-ibfk",
-    "round": 17
+    "round": 16
    },
    {
-    "home": "tr-gb",
-    "away": "tr-riz",
-    "round": 17
+    "home": "tr-koc",
+    "away": "tr-kas",
+    "round": 16
    },
    {
-    "home": "tr-gs",
-    "away": "tr-gfk",
-    "round": 17
-   },
-   {
-    "home": "tr-cor",
+    "home": "tr-erz",
     "away": "tr-amd",
+    "round": 17
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-koc",
     "round": 17
    },
    {
     "home": "tr-bjk",
-    "away": "tr-aln",
+    "away": "tr-riz",
     "round": 17
    },
    {
-    "home": "tr-goz",
-    "away": "tr-kon",
+    "home": "tr-ts",
+    "away": "tr-kas",
     "round": 17
    },
    {
-    "home": "tr-sam",
-    "away": "tr-koc",
-    "round": 18
-   },
-   {
-    "home": "tr-kas",
+    "home": "tr-fb",
     "away": "tr-gfk",
-    "round": 18
+    "round": 17
    },
    {
-    "home": "tr-goz",
-    "away": "tr-bjk",
-    "round": 18
+    "home": "tr-gs",
+    "away": "tr-gb",
+    "round": 17
    },
    {
     "home": "tr-cor",
-    "away": "tr-erz",
-    "round": 18
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-eyp",
-    "round": 18
+    "away": "tr-sam",
+    "round": 17
    },
    {
     "home": "tr-kon",
     "away": "tr-aln",
-    "round": 18
+    "round": 17
    },
    {
-    "home": "tr-riz",
-    "away": "tr-amd",
-    "round": 18
+    "home": "tr-ibfk",
+    "away": "tr-eyp",
+    "round": 17
    },
    {
-    "home": "tr-gs",
-    "away": "tr-ibfk",
-    "round": 18
-   },
-   {
-    "home": "tr-ts",
+    "home": "tr-amd",
     "away": "tr-fb",
     "round": 18
    },
    {
-    "home": "tr-sam",
-    "away": "tr-bjk",
-    "round": 19
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-gs",
-    "round": 19
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-riz",
-    "round": 19
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-goz",
-    "round": 19
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-ibfk",
-    "round": 19
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-amd",
-    "round": 19
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-gb",
-    "round": 19
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-koc",
-    "round": 19
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-cor",
-    "round": 19
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-sam",
-    "round": 20
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-kon",
-    "round": 20
+    "home": "tr-bjk",
+    "away": "tr-kas",
+    "round": 18
    },
    {
     "home": "tr-goz",
-    "away": "tr-eyp",
-    "round": 20
+    "away": "tr-sam",
+    "round": 18
    },
    {
-    "home": "tr-bjk",
-    "away": "tr-amd",
-    "round": 20
+    "home": "tr-aln",
+    "away": "tr-gb",
+    "round": 18
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-ibfk",
+    "round": 18
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-cor",
+    "round": 18
    },
    {
     "home": "tr-gfk",
     "away": "tr-ts",
-    "round": 20
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-fb",
-    "round": 20
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-koc",
-    "round": 20
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-gs",
-    "round": 20
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-aln",
-    "round": 20
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-erz",
-    "round": 21
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-fb",
-    "round": 21
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-koc",
-    "round": 21
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-riz",
-    "round": 21
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-eyp",
-    "round": 21
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-goz",
-    "round": 21
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-gb",
-    "round": 21
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-kon",
-    "round": 21
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-gfk",
-    "round": 21
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-sam",
-    "round": 22
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-kas",
-    "round": 22
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-ibfk",
-    "round": 22
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-fb",
-    "round": 22
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-gb",
-    "round": 22
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-kon",
-    "round": 22
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-cor",
-    "round": 22
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-riz",
-    "round": 22
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-erz",
-    "round": 22
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-sam",
-    "round": 23
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-fb",
-    "round": 23
+    "round": 18
    },
    {
     "home": "tr-kon",
-    "away": "tr-cor",
-    "round": 23
+    "away": "tr-erz",
+    "round": 18
    },
    {
-    "home": "tr-gb",
-    "away": "tr-ibfk",
-    "round": 23
-   },
-   {
-    "home": "tr-riz",
+    "home": "tr-eyp",
     "away": "tr-gs",
-    "round": 23
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-gfk",
-    "round": 23
+    "round": 18
    },
    {
     "home": "tr-ts",
     "away": "tr-amd",
-    "round": 23
+    "round": 19
    },
    {
-    "home": "tr-goz",
-    "away": "tr-kas",
-    "round": 23
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-erz",
-    "round": 23
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-sam",
-    "round": 24
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-ts",
-    "round": 24
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-amd",
-    "round": 24
-   },
-   {
-    "home": "tr-koc",
+    "home": "tr-cor",
     "away": "tr-kon",
-    "round": 24
+    "round": 19
    },
    {
     "home": "tr-fb",
-    "away": "tr-cor",
-    "round": 24
+    "away": "tr-ibfk",
+    "round": 19
    },
    {
-    "home": "tr-gb",
-    "away": "tr-goz",
-    "round": 24
+    "home": "tr-riz",
+    "away": "tr-gb",
+    "round": 19
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-bjk",
+    "round": 19
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-gs",
+    "round": 19
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-gfk",
+    "round": 19
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-erz",
+    "round": 19
    },
    {
     "home": "tr-kas",
-    "away": "tr-riz",
-    "round": 24
+    "away": "tr-koc",
+    "round": 19
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-amd",
+    "round": 20
    },
    {
     "home": "tr-ibfk",
     "away": "tr-bjk",
-    "round": 24
+    "round": 20
    },
    {
-    "home": "tr-erz",
-    "away": "tr-gfk",
-    "round": 24
+    "home": "tr-riz",
+    "away": "tr-koc",
+    "round": 20
    },
    {
     "home": "tr-sam",
     "away": "tr-aln",
-    "round": 25
+    "round": 20
    },
    {
-    "home": "tr-koc",
-    "away": "tr-gs",
-    "round": 25
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-kas",
-    "round": 25
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-amd",
-    "round": 25
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-riz",
-    "round": 25
+    "home": "tr-gfk",
+    "away": "tr-kon",
+    "round": 20
    },
    {
     "home": "tr-cor",
-    "away": "tr-ibfk",
-    "round": 25
+    "away": "tr-gs",
+    "round": 20
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-gb",
+    "round": 20
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-erz",
+    "round": 20
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-fb",
+    "round": 20
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-amd",
+    "round": 21
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-erz",
+    "round": 21
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-sam",
+    "round": 21
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-goz",
+    "round": 21
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-gb",
+    "round": 21
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-bjk",
+    "round": 21
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-koc",
+    "round": 21
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-ts",
+    "round": 21
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-kon",
+    "round": 21
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-amd",
+    "round": 22
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-kas",
+    "round": 22
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-gfk",
+    "round": 22
    },
    {
     "home": "tr-eyp",
     "away": "tr-ts",
+    "round": 22
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-gs",
+    "round": 22
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-goz",
+    "round": 22
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-aln",
+    "round": 22
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-kon",
+    "round": 22
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-erz",
+    "round": 22
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-gb",
+    "round": 23
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-bjk",
+    "round": 23
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-cor",
+    "round": 23
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-eyp",
+    "round": 23
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-sam",
+    "round": 23
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-goz",
+    "round": 23
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-erz",
+    "round": 23
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-riz",
+    "round": 23
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-aln",
+    "round": 23
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-amd",
+    "round": 24
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-eyp",
+    "round": 24
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-sam",
+    "round": 24
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-ts",
+    "round": 24
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-kas",
+    "round": 24
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-goz",
+    "round": 24
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-bjk",
+    "round": 24
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-fb",
+    "round": 24
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-kon",
+    "round": 24
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-goz",
     "round": 25
    },
    {
@@ -2001,333 +1971,378 @@
     "round": 25
    },
    {
-    "home": "tr-kon",
-    "away": "tr-sam",
-    "round": 26
-   },
-   {
     "home": "tr-eyp",
-    "away": "tr-gb",
-    "round": 26
+    "away": "tr-cor",
+    "round": 25
    },
    {
-    "home": "tr-riz",
+    "home": "tr-sam",
+    "away": "tr-erz",
+    "round": 25
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-ts",
+    "round": 25
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-gs",
+    "round": 25
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-riz",
+    "round": 25
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-fb",
+    "round": 25
+   },
+   {
+    "home": "tr-amd",
     "away": "tr-cor",
     "round": 26
    },
    {
-    "home": "tr-bjk",
-    "away": "tr-kas",
-    "round": 26
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-gfk",
-    "round": 26
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-goz",
-    "round": 26
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-aln",
-    "round": 26
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-erz",
-    "round": 26
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-ts",
-    "round": 26
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-eyp",
-    "round": 27
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-amd",
-    "round": 27
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-gs",
-    "round": 27
-   },
-   {
     "home": "tr-gb",
-    "away": "tr-bjk",
-    "round": 27
+    "away": "tr-koc",
+    "round": 26
    },
    {
-    "home": "tr-aln",
+    "home": "tr-bjk",
     "away": "tr-fb",
-    "round": 27
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-gfk",
-    "round": 27
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-ibfk",
-    "round": 27
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-goz",
-    "round": 27
+    "round": 26
    },
    {
     "home": "tr-ts",
     "away": "tr-erz",
+    "round": 26
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-ibfk",
+    "round": 26
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-kas",
+    "round": 26
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-goz",
+    "round": 26
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-gfk",
+    "round": 26
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-eyp",
+    "round": 26
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-aln",
+    "round": 27
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-kon",
+    "round": 27
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-erz",
+    "round": 27
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-bjk",
+    "round": 27
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-goz",
+    "round": 27
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-eyp",
     "round": 27
    },
    {
     "home": "tr-sam",
     "away": "tr-gs",
-    "round": 28
+    "round": 27
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-kas",
+    "round": 27
    },
    {
     "home": "tr-ibfk",
-    "away": "tr-eyp",
-    "round": 28
+    "away": "tr-riz",
+    "round": 27
    },
    {
-    "home": "tr-riz",
-    "away": "tr-goz",
-    "round": 28
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-gfk",
-    "round": 28
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-bjk",
-    "round": 28
-   },
-   {
-    "home": "tr-erz",
+    "home": "tr-bjk",
     "away": "tr-amd",
     "round": 28
    },
    {
-    "home": "tr-fb",
-    "away": "tr-gb",
-    "round": 28
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-aln",
-    "round": 28
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-kas",
-    "round": 28
-   },
-   {
-    "home": "tr-sam",
-    "away": "tr-riz",
-    "round": 29
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-eyp",
-    "round": 29
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-gfk",
-    "round": 29
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-amd",
-    "round": 29
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-fb",
-    "round": 29
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-aln",
-    "round": 29
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-koc",
-    "round": 29
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-ts",
-    "round": 29
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-cor",
-    "round": 29
-   },
-   {
-    "home": "tr-gb",
-    "away": "tr-sam",
-    "round": 30
-   },
-   {
-    "home": "tr-ts",
-    "away": "tr-kas",
-    "round": 30
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-kon",
-    "round": 30
-   },
-   {
-    "home": "tr-gs",
-    "away": "tr-eyp",
-    "round": 30
-   },
-   {
     "home": "tr-goz",
     "away": "tr-aln",
-    "round": 30
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-fb",
-    "round": 30
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-koc",
-    "round": 30
-   },
-   {
-    "home": "tr-bjk",
-    "away": "tr-riz",
-    "round": 30
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-ibfk",
-    "round": 30
-   },
-   {
-    "home": "tr-gfk",
-    "away": "tr-sam",
-    "round": 31
-   },
-   {
-    "home": "tr-kas",
-    "away": "tr-gb",
-    "round": 31
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-bjk",
-    "round": 31
-   },
-   {
-    "home": "tr-eyp",
-    "away": "tr-kon",
-    "round": 31
-   },
-   {
-    "home": "tr-fb",
-    "away": "tr-ibfk",
-    "round": 31
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-koc",
-    "round": 31
-   },
-   {
-    "home": "tr-cor",
-    "away": "tr-ts",
-    "round": 31
-   },
-   {
-    "home": "tr-amd",
-    "away": "tr-goz",
-    "round": 31
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-gs",
-    "round": 31
+    "round": 28
    },
    {
     "home": "tr-eyp",
     "away": "tr-sam",
-    "round": 32
-   },
-   {
-    "home": "tr-erz",
-    "away": "tr-kas",
-    "round": 32
-   },
-   {
-    "home": "tr-kon",
-    "away": "tr-fb",
-    "round": 32
-   },
-   {
-    "home": "tr-ibfk",
-    "away": "tr-riz",
-    "round": 32
+    "round": 28
    },
    {
     "home": "tr-koc",
     "away": "tr-ts",
-    "round": 32
+    "round": 28
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-bjk",
-    "round": 32
+    "home": "tr-erz",
+    "away": "tr-gb",
+    "round": 28
    },
    {
-    "home": "tr-goz",
-    "away": "tr-gs",
-    "round": 32
+    "home": "tr-fb",
+    "away": "tr-riz",
+    "round": 28
    },
    {
-    "home": "tr-amd",
-    "away": "tr-aln",
-    "round": 32
+    "home": "tr-gs",
+    "away": "tr-gfk",
+    "round": 28
    },
    {
     "home": "tr-cor",
+    "away": "tr-ibfk",
+    "round": 28
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-kas",
+    "round": 28
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-gfk",
+    "round": 29
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-ibfk",
+    "round": 29
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-eyp",
+    "round": 29
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-riz",
+    "round": 29
+   },
+   {
+    "home": "tr-kas",
     "away": "tr-gb",
-    "round": 32
+    "round": 29
    },
    {
     "home": "tr-fb",
     "away": "tr-sam",
-    "round": 33
+    "round": 29
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-koc",
+    "round": 29
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-cor",
+    "round": 29
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-bjk",
+    "round": 29
+   },
+   {
+    "home": "tr-ibfk",
+    "away": "tr-amd",
+    "round": 30
    },
    {
     "home": "tr-kas",
+    "away": "tr-cor",
+    "round": 30
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-kon",
+    "round": 30
+   },
+   {
+    "home": "tr-koc",
+    "away": "tr-aln",
+    "round": 30
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-gs",
+    "round": 30
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-eyp",
+    "round": 30
+   },
+   {
+    "home": "tr-ts",
+    "away": "tr-sam",
+    "round": 30
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-bjk",
+    "round": 30
+   },
+   {
+    "home": "tr-goz",
     "away": "tr-erz",
+    "round": 30
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-koc",
+    "round": 31
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-sam",
+    "round": 31
+   },
+   {
+    "home": "tr-aln",
+    "away": "tr-eyp",
+    "round": 31
+   },
+   {
+    "home": "tr-cor",
+    "away": "tr-bjk",
+    "round": 31
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-ts",
+    "round": 31
+   },
+   {
+    "home": "tr-goz",
+    "away": "tr-fb",
+    "round": 31
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-kon",
+    "round": 31
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-gfk",
+    "round": 31
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-ibfk",
+    "round": 31
+   },
+   {
+    "home": "tr-eyp",
+    "away": "tr-amd",
+    "round": 32
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-koc",
+    "round": 32
+   },
+   {
+    "home": "tr-kas",
+    "away": "tr-gs",
+    "round": 32
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-riz",
+    "round": 32
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-ibfk",
+    "round": 32
+   },
+   {
+    "home": "tr-fb",
+    "away": "tr-ts",
+    "round": 32
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-goz",
+    "round": 32
+   },
+   {
+    "home": "tr-kon",
+    "away": "tr-cor",
+    "round": 32
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-aln",
+    "round": 32
+   },
+   {
+    "home": "tr-amd",
+    "away": "tr-kas",
+    "round": 33
+   },
+   {
+    "home": "tr-riz",
+    "away": "tr-ibfk",
+    "round": 33
+   },
+   {
+    "home": "tr-sam",
+    "away": "tr-eyp",
     "round": 33
    },
    {
     "home": "tr-gb",
-    "away": "tr-kon",
+    "away": "tr-ts",
+    "round": 33
+   },
+   {
+    "home": "tr-erz",
+    "away": "tr-bjk",
+    "round": 33
+   },
+   {
+    "home": "tr-gfk",
+    "away": "tr-gs",
     "round": 33
    },
    {
@@ -2336,73 +2351,58 @@
     "round": 33
    },
    {
-    "home": "tr-amd",
-    "away": "tr-gs",
+    "home": "tr-fb",
+    "away": "tr-koc",
     "round": 33
    },
    {
-    "home": "tr-ibfk",
-    "away": "tr-ts",
-    "round": 33
-   },
-   {
-    "home": "tr-riz",
-    "away": "tr-eyp",
-    "round": 33
-   },
-   {
-    "home": "tr-koc",
-    "away": "tr-bjk",
-    "round": 33
-   },
-   {
-    "home": "tr-gfk",
+    "home": "tr-kon",
     "away": "tr-goz",
     "round": 33
    },
    {
-    "home": "tr-sam",
-    "away": "tr-kas",
+    "home": "tr-amd",
+    "away": "tr-sam",
     "round": 34
    },
    {
-    "home": "tr-ts",
-    "away": "tr-kon",
+    "home": "tr-kas",
+    "away": "tr-riz",
     "round": 34
    },
    {
-    "home": "tr-riz",
-    "away": "tr-ibfk",
-    "round": 34
-   },
-   {
-    "home": "tr-goz",
-    "away": "tr-koc",
-    "round": 34
-   },
-   {
-    "home": "tr-amd",
+    "home": "tr-koc",
     "away": "tr-cor",
     "round": 34
    },
    {
-    "home": "tr-eyp",
-    "away": "tr-bjk",
-    "round": 34
-   },
-   {
-    "home": "tr-aln",
-    "away": "tr-gb",
-    "round": 34
-   },
-   {
     "home": "tr-erz",
+    "away": "tr-gfk",
+    "round": 34
+   },
+   {
+    "home": "tr-bjk",
+    "away": "tr-ts",
+    "round": 34
+   },
+   {
+    "home": "tr-gs",
+    "away": "tr-aln",
+    "round": 34
+   },
+   {
+    "home": "tr-gb",
+    "away": "tr-ibfk",
+    "round": 34
+   },
+   {
+    "home": "tr-kon",
     "away": "tr-fb",
     "round": 34
    },
    {
-    "home": "tr-gfk",
-    "away": "tr-gs",
+    "home": "tr-goz",
+    "away": "tr-eyp",
     "round": 34
    }
   ]

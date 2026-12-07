@@ -1,5 +1,5 @@
 {
- "version": 2026120506,
+ "version": 2026120717,
  "competitions": [
   {
    "id": "tr-superlig",
@@ -14,7 +14,7 @@
     "gd",
     "gf"
    ],
-   "goalFactor": 1.052
+   "goalFactor": 1.048
   },
   {
    "id": "tr-1lig",
@@ -29,7 +29,7 @@
     "gd",
     "gf"
    ],
-   "goalFactor": 1.036
+   "goalFactor": 1.045
   },
   {
    "id": "eng-premier",
@@ -67,7 +67,7 @@
    "short": "İtalya",
    "format": "league",
    "teams": 20,
-   "goalFactor": 1.008,
+   "goalFactor": 1.01,
    "tiebreak": [
     "pts",
     "h2hPts",
@@ -228,7 +228,7 @@
    "country": "TR",
    "competition": "tr-superlig",
    "kind": "club",
-   "attack": 65,
+   "attack": 66,
    "defence": 69,
    "colors": [
     "#0055A4",
@@ -970,7 +970,7 @@
    "country": "IT",
    "competition": "ita-seriea",
    "kind": "club",
-   "attack": 82,
+   "attack": 81,
    "defence": 78,
    "colors": [
     "#1E71B8",
@@ -2258,8 +2258,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 71,
-   "defence": 71,
+   "attack": 72,
+   "defence": 70,
    "colors": [
     "#00843D",
     "#FFFFFF"
@@ -2272,8 +2272,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 68,
-   "defence": 66,
+   "attack": 69,
+   "defence": 64,
    "colors": [
     "#E30613",
     "#FFD100"
@@ -2286,7 +2286,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 59,
+   "attack": 60,
    "defence": 63,
    "colors": [
     "#E30613",
@@ -2301,7 +2301,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 59,
-   "defence": 63,
+   "defence": 64,
    "colors": [
     "#E30613",
     "#FFD200"
@@ -2315,7 +2315,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 71,
-   "defence": 57,
+   "defence": 59,
    "colors": [
     "#E30613",
     "#111111"
@@ -2328,7 +2328,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 68,
+   "attack": 67,
    "defence": 65,
    "colors": [
     "#6A1B9A",
@@ -2342,7 +2342,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 65,
+   "attack": 67,
    "defence": 69,
    "colors": [
     "#00843D",
@@ -2356,7 +2356,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 63,
+   "attack": 62,
    "defence": 62,
    "colors": [
     "#E30613",
@@ -2399,7 +2399,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 61,
-   "defence": 55,
+   "defence": 56,
    "colors": [
     "#0055A4",
     "#FFFFFF"
@@ -2412,8 +2412,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 60,
-   "defence": 63,
+   "attack": 59,
+   "defence": 64,
    "colors": [
     "#E30613",
     "#0E1E5B"
@@ -2454,8 +2454,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 57,
-   "defence": 65,
+   "attack": 56,
+   "defence": 66,
    "colors": [
     "#E30613",
     "#0055A4"
@@ -2469,7 +2469,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 59,
-   "defence": 62,
+   "defence": 63,
    "colors": [
     "#E30613",
     "#FFFFFF"
@@ -2482,8 +2482,8 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 63,
-   "defence": 58,
+   "attack": 62,
+   "defence": 59,
    "colors": [
     "#111111",
     "#FFFFFF"
@@ -2496,7 +2496,7 @@
    "country": "TR",
    "competition": "tr-1lig",
    "kind": "club",
-   "attack": 55,
+   "attack": 56,
    "defence": 58,
    "colors": [
     "#E30613",
@@ -2511,7 +2511,7 @@
    "competition": "tr-1lig",
    "kind": "club",
    "attack": 57,
-   "defence": 55,
+   "defence": 56,
    "colors": [
     "#FFD100",
     "#111111"
@@ -2762,7 +2762,7 @@
    "country": "DK",
    "competition": "national",
    "kind": "national",
-   "attack": 82,
+   "attack": 83,
    "defence": 75,
    "colors": [
     "#C8102E",
@@ -2861,7 +2861,7 @@
    "competition": "national",
    "kind": "national",
    "attack": 76,
-   "defence": 80,
+   "defence": 81,
    "colors": [
     "#FFCD00",
     "#00843D"
@@ -3070,7 +3070,7 @@
    "country": "NG",
    "competition": "national",
    "kind": "national",
-   "attack": 78,
+   "attack": 79,
    "defence": 74,
    "colors": [
     "#008751",

@@ -1,11 +1,11 @@
 {
- "version": 2026120506,
- "generatedAt": "2026-12-05T06:47:12Z",
+ "version": 2026120717,
+ "generatedAt": "2026-12-07T17:47:24Z",
  "season": "2026-27",
  "superLigWeek": 13,
  "files": {
-  "teams.json": "dc2a16ec82429dbac3da8ec5f67714a6efe7dbe52166c9ec01063d4a04238da7",
-  "season-tr-superlig.json": "e060faa11c8265bf1cbe05d17c7a58622e30918cc8a7f3f7195c146a9d843340",
-  "squads.json": "d25d6c488808471d64b93e4aa5485e95af6800cbcf64f704904d0bc05a8b51c7"
+  "teams.json": "fd7e2a810698123c50e4eeeab35cdf637c39eada48966ee4f0e6c8d217333fca",
+  "season-tr-superlig.json": "21b0ae5314cf67a80293729e2ab91f28e42eb85d1c0cd49a36bcd45cf5dea49c",
+  "squads.json": "a09562ca8f9c1e5770c031ed08f32dd215285d3e025277510cf9d5eb3760c9cc"
  }
 }
